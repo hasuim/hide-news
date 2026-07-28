@@ -5,244 +5,262 @@
     "thesis": "botが弾かれる根本は「機械がコンテンツに小額を払う手段が無い」こと。ステーブルコインはM2Mマイクロ決済に唯一フィットする通貨で、「弾く」を「払えば通す」に変える鍵。ただし支払い(ステーブルコイン)＋身元(デジタルID/VC)の両輪で初めて成立し、政府系の非経済的な遮断は対象外。決済×Agentic Commerce×デジタルIDが交わる横断軸として定点観測する。",
     "items": [
       {
-        "source": "PYMNTS", "date": "2026-07-24", "theme": "Agentic Commerce",
-        "title": "Samsung Wallet、ステーブルコイン統合でモバイル金融ハブ化を計画",
-        "link": "https://www.pymnts.com/cryptocurrency/2026/samsung-wallet-plans-stablecoin-integration-to-build-mobile-financial-hub/",
-        "summary": "Galaxy Unpackedで表明。数億台のスマホ標準ウォレットがステーブルコイン対応すれば、機械決済の受け皿が一気に拡大。"
+        "source": "Biometric Update", "date": "2026-07-27", "theme": "デジタルアイデンティティ/VC",
+        "title": "AIエージェントが「認証し・行動し・支払う」ための委任IDスタックが立ち上がる",
+        "link": "https://www.biometricupdate.com/202607/delegated-identity-stack-emerges-for-ai-agents-to-authenticate-act-and-pay",
+        "summary": "人間に代わって動くAIに権限を委任する認証層が形成中。機械決済に不可欠な「誰の代理か」を担保する本丸。"
       },
       {
-        "source": "ペイメントナビ", "date": "2026-07-24", "theme": "決済・フィンテック",
-        "title": "AIエージェント「Auxia」導入でd払いのクリック率が平均1.7倍に",
-        "link": "https://paymentnavi.com/paymentnews/177312.html",
-        "summary": "ドコモがd払いのA/BテストにAIエージェントを導入し成果。決済アプリ内の意思決定をAIが最適化する実例。"
+        "source": "Finextra", "date": "2026-07-28", "theme": "決済・フィンテック",
+        "title": "Circle、IBMのブロックチェーン特許ポートフォリオを取得",
+        "link": "https://www.finextra.com/newsarticle/48152/circle-buys-ibms-blockchain-patent-portfolio?utm_medium=rssfinextra&utm_source=finextrafeed",
+        "summary": "USDC発行体が約1,000件の特許を一括取得。ステーブルコイン決済インフラの知財囲い込みが始まった。"
       },
       {
-        "source": "ペイメントナビ", "date": "2026-07-23", "theme": "決済・フィンテック",
-        "title": "日本円ステーブルコインJPYC、物流大手AZ-COM丸和と資本業務提携",
-        "link": "https://paymentnavi.com/paymentnews/177322.html",
-        "summary": "国産ステーブルコインが3PL大手と組みDX戦略で連携。円建てM2M決済の実需に向けた地固めが進む。"
+        "source": "Biometric Update", "date": "2026-07-27", "theme": "デジタルアイデンティティ/VC",
+        "title": "Keyfactor、Cofideを買収——AIエージェントが非人間IDの管理需要を押し上げる",
+        "link": "https://www.biometricupdate.com/202607/keyfactor-to-acquire-cofide-as-ai-agents-drive-identity-shift",
+        "summary": "管理対象が人間から数百万の自律エージェントへ移行。機械の身元管理が独立した市場として立ち上がる。"
       },
       {
-        "source": "PaymentsDive", "date": "2026-07-23", "theme": "決済・フィンテック",
-        "title": "越境決済Nium、Cypher買収でステーブルコイン戦略を加速",
-        "link": "https://www.paymentsdive.com/news/nium-targets-stablecoins-growth/826027/",
-        "summary": "今月Cypherを買収し成長を狙う。越境送金インフラがステーブルコインを軸に再編される流れを象徴。"
+        "source": "PYMNTS", "date": "2026-07-28", "theme": "Agentic Commerce",
+        "title": "AIエージェントが間違えたとき、誰が責任を取るのか",
+        "link": "https://www.pymnts.com/opinion/2026/when-ai-agents-get-it-wrong-who-takes-the-call/",
+        "summary": "どの判断をAIに任せ、どれを人が持つかの線引きが必須と提言。機械決済の実装は責任分界の設計が先。"
       },
       {
-        "source": "McKinsey", "date": "2026-07-21", "theme": "コンサル/政策",
-        "title": "エージェント型AIでサプライチェーンを動かす",
-        "link": "https://www.mckinsey.com/capabilities/operations/our-insights/powering-supply-chain-with-agentic-ai",
-        "summary": "孤立した実証を越え、人・プロセス・システムを横断してAIが自律実行する必要性を指摘。機械が動かす商流の設計論。"
+        "source": "Finextra", "date": "2026-07-28", "theme": "決済・フィンテック",
+        "title": "X Money、米国での提供を開始",
+        "link": "https://www.finextra.com/newsarticle/48157/x-money-starts-us-rollout?utm_medium=rssfinextra&utm_source=finextrafeed",
+        "summary": "MuskのX上の決済機能が米Premium会員向けに解禁。SNSが決済レイヤーを内製する動きが現実に。"
       }
     ]
   },
   "picks": [
     {
-      "theme": "決済・フィンテック", "rating": 3, "source": "Finextra", "date": "2026-07-24",
-      "title": "Commerzbank、抵抗を解きUniCreditの買収交渉入りに合意",
-      "link": "https://www.finextra.com/newsarticle/48143/commerzbank-relents-enters-talks-with-unicredit-for-takeover?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "summary": "数カ月の抵抗を経て独大手が伊UniCreditとの協議入り。実現すれば欧州銀行再編の号砲となる大型ディール。"
+      "theme": "決済・フィンテック", "rating": 3, "source": "Finextra", "date": "2026-07-28",
+      "title": "X Money、米国ロールアウト開始——SNSが決済を飲み込む",
+      "link": "https://www.finextra.com/newsarticle/48157/x-money-starts-us-rollout?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "summary": "X（旧Twitter）のPremium会員向けに米国で提供開始。巨大SNSが自前の決済網を持つ「everything app」構想が始動。"
     },
     {
-      "theme": "Agentic Commerce", "rating": 3, "source": "PYMNTS", "date": "2026-07-24",
-      "title": "Stripe、AIスタートアップOpenRouterを約100億ドルで買収交渉",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-doubles-down-ai-with-openrouter-deal/",
-      "summary": "決済大手がAIモデル仲介の新興を巨額買収と報道。Stripeがエージェント決済の中枢を握りに動く姿勢が鮮明。"
+      "theme": "デジタルアイデンティティ/VC", "rating": 3, "source": "Biometric Update", "date": "2026-07-27",
+      "title": "AIエージェント向け「委任IDスタック」が立ち上がる",
+      "link": "https://www.biometricupdate.com/202607/delegated-identity-stack-emerges-for-ai-agents-to-authenticate-act-and-pay",
+      "summary": "認証・行動・支払いを人に代わって行うAIの権限委任層が形成中。機械が払うWebの前提条件が整い始めた。"
     },
     {
-      "theme": "決済・フィンテック", "rating": 2, "source": "PaymentsDive", "date": "2026-07-24",
-      "title": "OCC、Wiseの信託銀行認可申請を却下",
-      "link": "https://www.paymentsdive.com/news/occ-denies-wise-trust-charter-application-aml-deficiencies/826166/",
-      "summary": "AML体制の不備を理由に米当局が却下し株価も下落。フィンテックの銀行免許取得の壁の高さを示す。"
+      "theme": "決済・フィンテック", "rating": 3, "source": "CoinDesk", "date": "2026-07-28",
+      "title": "米上院が暗号資産のClarity Actを棚上げ、ビットコインは下落",
+      "link": "https://www.coindesk.com/markets/2026/07/28/bitcoin-drops-as-south-korean-stocks-tumble-senate-shelves-crypto-clarity-act",
+      "summary": "市場構造法案の審議が先送りとなり相場が反落。米国の暗号資産規制の明確化がまた遠のいた。"
     },
     {
-      "theme": "決済・フィンテック", "rating": 2, "source": "ペイメントナビ", "date": "2026-07-23",
-      "title": "dポイント年間消費4,000億超、「使われる」ポイントで存在感",
-      "link": "https://paymentnavi.com/paymentnews/177330.html",
-      "summary": "ドコモのdポイント消費が初めて4,000億超。共通ポイント市場の拡大と経済圏競争の激化を映す。"
+      "theme": "決済・フィンテック", "rating": 2, "source": "PaymentsDive", "date": "2026-07-27",
+      "title": "Mastercard、詐欺対策ルールを強化——加盟店と銀行を巻き込む",
+      "link": "https://www.paymentsdive.com/news/mastercard-bolsters-scam-defense/826259/",
+      "summary": "Visaも並行して新ルールを準備。カード網が詐欺対策の負担を加盟店側にも広げる制度設計に動く。"
     },
     {
-      "theme": "デジタルアイデンティティ/VC", "rating": 2, "source": "CoinDesk", "date": "2026-07-24",
-      "title": "Sam Altman系World Network、AIディープフェイク対策で5,250万ドル調達",
-      "link": "https://www.coindesk.com/business/2026/07/24/sam-altman-backed-world-network-secures-fresh-funding-to-fight-online-ai-deepfakes",
-      "summary": "AI時代の「人間証明」需要を背景に資金調達。機械決済に不可欠な身元担保レイヤーへの投資が加速。"
+      "theme": "Agentic Commerce", "rating": 2, "source": "PYMNTS", "date": "2026-07-28",
+      "title": "AIエージェントが間違えたとき、誰が責任を取るのか",
+      "link": "https://www.pymnts.com/opinion/2026/when-ai-agents-get-it-wrong-who-takes-the-call/",
+      "summary": "AIに委ねる判断と人が持つ判断の線引きが必須と指摘。エージェント商取引の実装は責任設計が先行する。"
     },
     {
-      "theme": "コンサル/政策", "rating": 2, "source": "McKinsey", "date": "2026-07-22",
-      "title": "AIが変える保険の経済学——CEOのための戦略ガイド",
-      "link": "https://www.mckinsey.com/industries/financial-services/our-insights/how-ai-will-reshape-the-economics-of-insurance-a-ceos-guide-to-strategy",
-      "summary": "AIが業界の構造と力学を覆し得ると分析。今から備える保険・流通・技術提供者に競争優位が移ると提言。"
+      "theme": "デジタルアイデンティティ/VC", "rating": 2, "source": "ペイメントナビ", "date": "2026-07-28",
+      "title": "Photosynthとクマヒラ、デジタル身分証を行政・教育機関へ提供で協業",
+      "link": "https://paymentnavi.com/paymentnews/177489.html",
+      "summary": "クラウド・IoT・セキュリティの強みを持ち寄り普及を狙う。国内のデジタル身分証が公共領域で実装段階へ。"
+    },
+    {
+      "theme": "コンサル/政策", "rating": 2, "source": "McKinsey", "date": "2026-07-28",
+      "title": "AIは営業組織を置き換えるのではなく引き上げる",
+      "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/why-ai-will-elevate-instead-of-replace-commercial-teams",
+      "summary": "CovestroのCCOはAIを技術更新でなく事業戦略と捉えると語る。営業のAI活用は組織設計の問題という視座。"
     }
   ],
   "sections": {
     "決済・フィンテック": [
       {
-        "source": "Finextra", "date": "2026-07-24",
-        "title": "Commerzbank、UniCreditとの買収交渉入りに合意",
-        "link": "https://www.finextra.com/newsarticle/48143/commerzbank-relents-enters-talks-with-unicredit-for-takeover?utm_medium=rssfinextra&utm_source=finextrafeed",
-        "summary": "独大手が抵抗を解き伊UniCreditと協議へ。欧州銀行の国境を越えた再編が現実味を帯びる。"
+        "source": "Finextra", "date": "2026-07-28",
+        "title": "X Money、米国での提供を開始",
+        "link": "https://www.finextra.com/newsarticle/48157/x-money-starts-us-rollout?utm_medium=rssfinextra&utm_source=finextrafeed",
+        "summary": "米国のPremium／Premium Plus会員から順次解禁。SNS内で完結する送金・決済が本格稼働する。"
       },
       {
-        "source": "PaymentsDive", "date": "2026-07-24",
-        "title": "米OCC、Wiseの信託銀行認可を却下",
-        "link": "https://www.paymentsdive.com/news/occ-denies-wise-trust-charter-application-aml-deficiencies/826166/",
-        "summary": "AML不備を指摘され却下。Wiseはジーニアス法の枠組みで再申請の方針で、免許取得ハードルの高さが露呈。"
+        "source": "Finextra", "date": "2026-07-28",
+        "title": "Circle、IBMのブロックチェーン特許約1,000件を取得",
+        "link": "https://www.finextra.com/newsarticle/48152/circle-buys-ibms-blockchain-patent-portfolio?utm_medium=rssfinextra&utm_source=finextrafeed",
+        "summary": "USDC発行体が老舗の知財を一括買収。ステーブルコイン基盤を巡る特許防衛戦の始まりを示す。"
       },
       {
-        "source": "PaymentsDive", "date": "2026-07-24",
-        "title": "American Express、マーケ・技術投資を下期に増額",
-        "link": "https://www.paymentsdive.com/news/amex-ups-marketing-tech-spend/826146/",
-        "summary": "新規カード会員獲得へ広告と技術に資金を投下。プレミアム決済の顧客争奪が一段と激化。"
+        "source": "PaymentsDive", "date": "2026-07-27",
+        "title": "Mastercard、詐欺対策の防衛線を強化",
+        "link": "https://www.paymentsdive.com/news/mastercard-bolsters-scam-defense/826259/",
+        "summary": "加盟店と取引銀行を詐欺対策に参加させる新ルールを推進。Visaも同様の動きで業界標準が変わる。"
       },
       {
-        "source": "Finextra", "date": "2026-07-24",
-        "title": "Alipay+、香港ハンセン銀行と越境QRコード決済で提携",
-        "link": "https://www.finextra.com/newsarticle/48141/alipay-partners-with-hong-kongs-hang-seng-bank-for-cross-border-qr-code-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-        "summary": "Ant系Alipay+が香港でQR決済を可能に。アジア域内の相互運用決済網が着実に拡張。"
+        "source": "Finextra", "date": "2026-07-27",
+        "title": "英大手銀で障害、Lloyds・Barclaysの顧客が送金不能に",
+        "link": "https://www.finextra.com/newsarticle/48151/outage-leaves-uk-bank-customers-unable-to-make-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+        "summary": "月曜にオンライン決済が広範囲で不通に。決済インフラの単一障害点リスクが改めて露呈した。"
       },
       {
-        "source": "ペイメントナビ", "date": "2026-07-23",
-        "title": "GMOあおぞらネット銀行、ログインに「パスキー認証」を導入",
-        "link": "https://paymentnavi.com/paymentnews/177324.html",
-        "summary": "ネット銀行がパスワードレスのパスキー認証を採用。安全性と利便性を両立するログイン方式が普及局面へ。"
+        "source": "Finextra", "date": "2026-07-28",
+        "title": "インドBank of Baroda、サイバー攻撃で情報流出を確認",
+        "link": "https://www.finextra.com/newsarticle/48154/bank-of-baroda-hit-by-cyberattack?utm_medium=rssfinextra&utm_source=finextrafeed",
+        "summary": "従業員のメールアカウント乗っ取りが起点。銀行の防御は依然として「人」が最弱点であることを示す。"
       },
       {
-        "source": "Finextra", "date": "2026-07-23",
-        "title": "米裁判所、Zelleの詐欺被害訴訟の棄却申立てを却下",
-        "link": "https://www.finextra.com/newsarticle/48139/judge-rejects-zelle-bid-to-dismiss-lawsuit-over-fraud-losses?utm_medium=rssfinextra&utm_source=finextrafeed",
-        "summary": "NY州司法長官が利用者保護怠慢を主張する訴訟が続行へ。P2P決済の詐欺責任を巡る争点が焦点に。"
+        "source": "Finextra", "date": "2026-07-28",
+        "title": "IMF、ブラジルに暗号資産の監督強化を勧告",
+        "link": "https://www.finextra.com/newsarticle/48156/imf-issues-crypto-asset-warning-to-brazil?utm_medium=rssfinextra&utm_source=finextrafeed",
+        "summary": "急拡大するデジタル資産市場に対しより緊密な監督を要請。新興国の規制整備を国際機関が後押しする構図。"
       },
       {
-        "source": "Finextra", "date": "2026-07-23",
-        "title": "暗号資産取引所BitMEX、11年の歴史に幕",
-        "link": "https://www.finextra.com/newsarticle/48137/bitmex-shuts-down-operations?utm_medium=rssfinextra&utm_source=finextrafeed",
-        "summary": "老舗デリバティブ取引所が事業停止。機関資金流入で様変わりする暗号資産市場の淘汰局面を示す。"
+        "source": "ペイメントナビ", "date": "2026-07-28",
+        "title": "海外送金「Brastel Remit」、ローソン銀行ATMで取扱開始",
+        "link": "https://paymentnavi.com/paymentnews/177477.html",
+        "summary": "ブラステルとローソン銀行が連携し全国のATMを送金窓口に。在留外国人向け送金の接点が一気に広がる。"
+      },
+      {
+        "source": "ペイメントナビ", "date": "2026-07-28",
+        "title": "インフキュリオン、カード発行基盤「Xard」に与信・保証オプションを追加",
+        "link": "https://paymentnavi.com/paymentnews/177481.html",
+        "summary": "同社が与信枠設定と未回収リスク保証を担う。事業会社のクレカ発行参入のハードルを大きく下げる。"
       }
     ],
     "Agentic Commerce": [
       {
-        "source": "PYMNTS", "date": "2026-07-24",
-        "title": "Stripe、AI仲介OpenRouterを約100億ドルで買収交渉",
-        "link": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-doubles-down-ai-with-openrouter-deal/",
-        "summary": "決済大手がAIモデル仲介の新興を巨額買収と報道。エージェント決済の中核を押さえる布石。"
+        "source": "PYMNTS", "date": "2026-07-28",
+        "title": "AIエージェントが間違えたとき、誰が責任を取るのか",
+        "link": "https://www.pymnts.com/opinion/2026/when-ai-agents-get-it-wrong-who-takes-the-call/",
+        "summary": "AIに任せる判断と人が担う判断を明示すべきと提言。エージェント決済のガバナンス論が具体化してきた。"
       },
       {
-        "source": "PYMNTS", "date": "2026-07-24",
-        "title": "Samsung Wallet、ステーブルコイン統合を計画",
-        "link": "https://www.pymnts.com/cryptocurrency/2026/samsung-wallet-plans-stablecoin-integration-to-build-mobile-financial-hub/",
-        "summary": "スマホ標準ウォレットがステーブルコイン対応へ。モバイル金融ハブ化で機械決済の受け皿が拡大。"
+        "source": "PYMNTS", "date": "2026-07-28",
+        "title": "スマートなカゴが動かす3,490億ドルの機会",
+        "link": "https://www.pymnts.com/news/retail/2026/349-billion-could-move-through-a-much-smarter-checkout/",
+        "summary": "せっかくのオファーも見られなければ無価値と指摘。決済直前の提案最適化が巨大な売上機会になる。"
       },
       {
-        "source": "ペイメントナビ", "date": "2026-07-24",
-        "title": "AIエージェント「Auxia」でd払いのクリック率が1.7倍に",
-        "link": "https://paymentnavi.com/paymentnews/177312.html",
-        "summary": "ドコモがA/BテストにAIエージェントを導入し成果。決済アプリの体験最適化をAIが担う実例。"
+        "source": "PYMNTS", "date": "2026-07-28",
+        "title": "リアルタイム決済がレガシー基盤のコストを露わにする",
+        "link": "https://www.pymnts.com/real-time-payments/2026/real-time-payments-expose-the-cost-of-legacy-technology/",
+        "summary": "即時決済が当たり前になり企業の期待水準が上昇。旧来システムを抱える事業者の不利が鮮明になる。"
       },
       {
-        "source": "PaymentsDive", "date": "2026-07-23",
-        "title": "越境決済Nium、Cypher買収でステーブルコインに注力",
-        "link": "https://www.paymentsdive.com/news/nium-targets-stablecoins-growth/826027/",
-        "summary": "買収で成長戦略を加速。越境送金がステーブルコインを軸に再編される潮流を象徴。"
+        "source": "PYMNTS", "date": "2026-07-28",
+        "title": "発行会社の42％が不正・チャージバックを主要コストに挙げる",
+        "link": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/fraud-and-disputes-rank-as-a-top-cost-for-42-of-issuers/",
+        "summary": "ミリ秒単位の不正判定に加え「取引主体が本人でない」問題が浮上。エージェント決済時代の新たな論点。"
       },
       {
-        "source": "McKinsey", "date": "2026-07-23",
-        "title": "AIエージェントはFP&Aの経営操舵をどう助けるか",
-        "link": "https://www.mckinsey.com/capabilities/operations/our-insights/how-ai-agents-can-help-fp-and-a-better-steer-the-business",
-        "summary": "AIで継続的な財務計画が大規模に実用化。リスクの早期把握と迅速な意思決定を可能にすると分析。"
+        "source": "PYMNTS", "date": "2026-07-28",
+        "title": "Oportun、AIで定期支出を予測し自動積立を支援",
+        "link": "https://www.pymnts.com/consumer-finance/2026/oportun-deploys-ai-to-help-consumers-save-for-recurring-expenses/",
+        "summary": "定期請求を自動検知して先回りで貯蓄させる機能を追加。家計管理をAIが代行する実装例。"
       },
       {
-        "source": "McKinsey", "date": "2026-07-21",
-        "title": "エージェント型AIでサプライチェーンを動かす",
-        "link": "https://www.mckinsey.com/capabilities/operations/our-insights/powering-supply-chain-with-agentic-ai",
-        "summary": "孤立した実証を越えた横断オーケストレーションが鍵と指摘。商流全体をAIが自律運用する未来像。"
+        "source": "McKinsey", "date": "2026-07-27",
+        "title": "AIが創造性を解き放ち「エージェント・マネージャー」が台頭する",
+        "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/rewired-takes-how-ai-is-unlocking-creativity-and-heralding-the-rise-of-the-agent-manager",
+        "summary": "働き方・チーム構造・管理職の定義が問い直されると分析。AIを部下として束ねる職種が生まれる。"
       }
     ],
     "デジタルアイデンティティ/VC": [
       {
-        "source": "CoinDesk", "date": "2026-07-24",
-        "title": "Sam Altman系World Network、5,250万ドルを調達",
-        "link": "https://www.coindesk.com/business/2026/07/24/sam-altman-backed-world-network-secures-fresh-funding-to-fight-online-ai-deepfakes",
-        "summary": "AIディープフェイク対策の「人間証明」需要を背景に資金調達。機械時代の身元担保基盤への投資が拡大。"
+        "source": "Biometric Update", "date": "2026-07-27",
+        "title": "AIエージェントが認証・行動・支払いを行うための委任IDスタックが登場",
+        "link": "https://www.biometricupdate.com/202607/delegated-identity-stack-emerges-for-ai-agents-to-authenticate-act-and-pay",
+        "summary": "人の代理で動くAIに権限を委ねる仕組みが業界横断で形成中。機械決済の前提となる基盤層。"
       },
       {
-        "source": "Biometric Update", "date": "2026-07-24",
-        "title": "サンパウロ、World IDの生体データ収集を提訴",
-        "link": "https://www.biometricupdate.com/202607/sao-paulo-challenges-world-ids-biometric-data-collection-practices",
-        "summary": "消費者保護当局がTools for HumanityとAWSを提訴。生体認証IDのデータ収集の是非が法廷で争点に。"
+        "source": "Biometric Update", "date": "2026-07-27",
+        "title": "Keyfactor、Cofideを買収——非人間IDの管理需要が急拡大",
+        "link": "https://www.biometricupdate.com/202607/keyfactor-to-acquire-cofide-as-ai-agents-drive-identity-shift",
+        "summary": "AIエージェントとクラウド基盤の大量展開で管理対象が数百万規模に。ID管理の主戦場が機械側へ移る。"
       },
       {
-        "source": "Biometric Update", "date": "2026-07-24",
-        "title": "ギリシャ、4.15億ユーロの生体認証・パスポート・ID契約を公示",
-        "link": "https://www.biometricupdate.com/202607/greece-floats-massive-e415m-biometrics-passport-and-id-contract",
-        "summary": "デジタルID証と行政サービス基盤の大型入札を開始。国家規模のデジタルID投資が続く。"
+        "source": "Biometric Update", "date": "2026-07-27",
+        "title": "ベトナム、資産・データ・取引まで含むデジタルID法を検討",
+        "link": "https://www.biometricupdate.com/202607/vietnam-considers-digital-identity-law-for-assets-data-and-transactions",
+        "summary": "公安省案では人と組織に加えモノにも電子IDを付与。国家管理型IDの適用範囲が大きく広がる。"
       },
       {
-        "source": "Biometric Update", "date": "2026-07-24",
-        "title": "YubiKey 5.8、パスキーにハードウェア裏付けの認可機能を追加",
-        "link": "https://www.biometricupdate.com/202607/yubikey-5-8-brings-hardware-backed-authorization-to-passkeys",
-        "summary": "CTAP2.3対応でデジタル署名や認可ワークフローに拡張。パスキーの用途が本人確認を超えて広がる。"
+        "source": "Biometric Update", "date": "2026-07-27",
+        "title": "本人確認市場は「継続的な信頼」へシフト",
+        "link": "https://www.biometricupdate.com/202607/modern-identity-verification-market-navigates-shift-to-continuous-trust",
+        "summary": "一度きりの照合では不十分になり常時検証型へ移行。IDが状態ではなく継続プロセスになる転換。"
       },
       {
-        "source": "Biometric Update", "date": "2026-07-24",
-        "title": "Yoti、英国パブ向けにデジタル年齢証明を準備",
-        "link": "https://www.biometricupdate.com/202607/yoti-licensing-connect-prepare-uk-pubs-for-digital-proof-of-age",
-        "summary": "Licensing Connectと提携し飲食店での年齢確認をデジタル化。実店舗でのVC/年齢証明が実装段階へ。"
+        "source": "Biometric Update", "date": "2026-07-27",
+        "title": "アジアがSNS年齢確認モデルの実験場に",
+        "link": "https://www.biometricupdate.com/202607/asia-becomes-testing-ground-for-social-media-age-assurance-models",
+        "summary": "豪州のSMMA法を起点に各国で年齢確認の立法が加速。VC／年齢証明の実需が最も伸びる領域。"
       },
       {
-        "source": "Biometric Update", "date": "2026-07-24",
-        "title": "インドネシア、2カ月で2,000万件の生体認証SIM登録を目標",
-        "link": "https://www.biometricupdate.com/202607/indonesia-targets-20m-biometric-sim-registrations-in-two-months",
-        "summary": "7月開始の登録で既に1,000万件突破。新興国で生体認証の国民規模実装が急速に進む。"
+        "source": "Biometric Update", "date": "2026-07-27",
+        "title": "インドのDPI輸出戦略、ID・決済からAIへ拡張",
+        "link": "https://www.biometricupdate.com/202607/indias-dpi-export-strategy-evolves-beyond-identity-and-payments-to-ai",
+        "summary": "ID・決済基盤の導入国が25カ国に拡大し次はAI領域へ。デジタル公共基盤が外交資産になっている。"
       },
       {
-        "source": "Biometric Update", "date": "2026-07-24",
-        "title": "IDnow、新CEOにPhilippe Morel氏を起用",
-        "link": "https://www.biometricupdate.com/202607/idnow-appoints-philippe-morel-as-ceo-to-lead-next-growth-phase",
-        "summary": "欧州の本人確認大手が経営体制を刷新し次の成長段階へ。ID業界の再編と競争激化を映す人事。"
+        "source": "ペイメントナビ", "date": "2026-07-28",
+        "title": "Photosynthとクマヒラ、デジタル身分証の行政・教育機関向け提供で協業",
+        "link": "https://paymentnavi.com/paymentnews/177489.html",
+        "summary": "クラウド／IoT／物理セキュリティの強みを結合。国内のデジタル身分証が公共領域で実装フェーズへ。"
       }
     ],
     "コンサル/政策": [
       {
+        "source": "金融庁", "date": "2026-07-27",
+        "title": "FATFによる暗号資産・VASP基準の実施状況報告書を公表",
+        "link": "https://www.fsa.go.jp/inter/fatf/20260716/20260716.html",
+        "summary": "各国のトラベルルール等の実施状況を国際機関が点検。暗号資産のAML規制の到達点を示す基礎資料。"
+      },
+      {
+        "source": "金融庁", "date": "2026-07-27",
+        "title": "新興運用業者促進プログラム（日本版EMP）特設ページを更新",
+        "link": "https://www.fsa.go.jp/policy/pjlamc/emp/japanese_emp.html",
+        "summary": "新規参入運用業者の育成策の最新情報を整理。資産運用立国の担い手を増やす政策の進捗が読める。"
+      },
+      {
         "source": "金融庁", "date": "2026-07-24",
-        "title": "「資産運用サービスの高度化に向けたプログレスレポート2026」を公表",
-        "link": "https://www.fsa.go.jp/policy/pjlamc/20260724/20260724.html",
-        "summary": "資産運用立国に向けた進捗を整理。運用力・ガバナンス強化の政策方向を示す重要文書。"
+        "title": "金融分野の個人情報保護ガイドライン改正案、意見募集の結果を公表",
+        "link": "https://www.fsa.go.jp/news/r8/sonota/20260724/20260724.html",
+        "summary": "金融機関のデータ取扱いルールが更新へ。AI活用とデータ利活用の実務に直接効いてくる改正。"
       },
       {
-        "source": "総務省", "date": "2026-07-23",
-        "title": "令和8年版「情報通信白書」を公表",
-        "link": "https://www.soumu.go.jp/menu_news/s-news/01tsushin02_02000184.html",
-        "summary": "情報通信の現状を包括報告。AI・通信インフラを巡る国内政策の基礎データとして重要。"
+        "source": "デジタル庁", "date": "2026-07-28",
+        "title": "自治体の照会事務自動化など「国・地方AI共通サービス」実証事業を公示",
+        "link": "https://www.digital.go.jp/procurement",
+        "summary": "行政の問い合わせ対応をAIで共通化する実証を企画競争で募集。公共領域のAI実装が調達段階に入った。"
       },
       {
-        "source": "McKinsey", "date": "2026-07-22",
-        "title": "AIが変える保険の経済学——CEOのための戦略ガイド",
-        "link": "https://www.mckinsey.com/industries/financial-services/our-insights/how-ai-will-reshape-the-economics-of-insurance-a-ceos-guide-to-strategy",
-        "summary": "AIが業界構造を覆すと分析。今備える保険・流通・技術提供者に優位が移ると提言。"
+        "source": "デジタル庁", "date": "2026-07-27",
+        "title": "アジャイル開発に関する有識者検討会（第8回）の会議資料を公開",
+        "link": "https://www.digital.go.jp/councils/procurement-agile-opensource/agile-review-meeting/ec225afa-a029-418c-ad81-20989f61868c",
+        "summary": "政府調達へのアジャイル導入を議論。硬直的な一括発注からの脱却が制度面で進むかの試金石。"
       },
       {
-        "source": "McKinsey", "date": "2026-07-22",
-        "title": "グローバル・バランスシート2026——不均衡と分岐",
-        "link": "https://www.mckinsey.com/mgi/our-research/the-global-balance-sheet-2026-imbalance-and-divergence",
-        "summary": "世界の資産・負債構造の最新分析。資本の偏在と各国の分岐が投資環境を左右すると指摘。"
+        "source": "総務省", "date": "2026-07-27",
+        "title": "デジタル技術を活用した住民基本台帳事務のあり方に関する検討会（第1回）",
+        "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/digitaltech_juki/dai01kai.html",
+        "summary": "住基事務の効率化・高度化の検討が始動。国民IDの土台となる基幹事務の再設計につながる。"
       },
       {
-        "source": "McKinsey", "date": "2026-07-21",
-        "title": "チョークポイント——世界経済が締め付けられた時の対応",
-        "link": "https://www.mckinsey.com/capabilities/geopolitics/our-insights/chokepoints-how-to-respond-when-the-global-economy-gets-squeezed",
-        "summary": "ホルムズ海峡の緊張を例に、再ルート・代替・置換の3次元でリスク管理する重要性を説く。"
+        "source": "McKinsey", "date": "2026-07-28",
+        "title": "AIは営業組織を置き換えるのではなく引き上げる",
+        "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/why-ai-will-elevate-instead-of-replace-commercial-teams",
+        "summary": "CovestroのCCOはAIを技術更新でなく事業戦略と位置づける。導入の成否は組織設計で決まると示唆。"
       },
       {
-        "source": "McKinsey", "date": "2026-07-22",
-        "title": "AI経済における人間の優位性",
-        "link": "https://www.mckinsey.com/mhi/our-insights/the-human-advantage-in-an-ai-economy",
-        "summary": "技術投資だけでは優位は築けないと指摘。脳の健康とAI時代スキルを両立する仕組みが必要と提言。"
-      },
-      {
-        "source": "金融庁", "date": "2026-07-23",
-        "title": "暗号資産関連業者のサイバーセキュリティ課題と対策の研究調査を公表",
-        "link": "https://www.fsa.go.jp/policy/bgin/innovationtop.html",
-        "summary": "暗号資産業者のセキュリティ課題を体系整理。デジタル資産の安全な普及に向けた政策の土台。"
+        "source": "日本銀行", "date": "2026-07-24",
+        "title": "金融システムレポート別冊「2025年度の銀行・信用金庫決算」",
+        "link": "http://www.boj.or.jp/research/brp/fsr/fsrb260724.htm",
+        "summary": "金利上昇局面での邦銀・信金の収益構造を分析。国内金融機関の体力を測る年次の基礎資料。"
       }
     ]
   }
