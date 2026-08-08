@@ -1,326 +1,509 @@
 {
-  "generated_at": "2026-08-05T23:07:39.783551+09:00",
+  "generated_at": "2026-08-08T20:04:02.566070+09:00",
   "count": 120,
   "articles": [
     {
       "theme": "決済・フィンテック",
-      "source": "金融庁",
-      "title": "その他,G7サイバー・エキスパート・グループによる2026年クロスボーダー協調演習実施について公表しました。",
-      "link": "https://www.fsa.go.jp/inter/etc/20260805/cbce.html",
-      "published": "2026-08-05T08:00:00+00:00",
+      "source": "CoinDesk",
+      "title": "U.S. Senate opens first stage of crypto Clarity Act voting to give bill a chance next month",
+      "link": "https://www.coindesk.com/policy/2026/08/08/u-s-senate-opens-first-stage-of-crypto-clarity-act-voting-to-give-bill-a-chance-next-month",
+      "published": "2026-08-08T00:07:24+00:00",
       "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "金融庁",
-      "title": "「サステナブルファイナンス有識者会議（第30回）意見要旨」について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/singi/20260805.html",
-      "published": "2026-08-05T08:00:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "金融庁",
-      "title": "「サステナブルファイナンス有識者会議」（第30回）議事録について公表しました。",
-      "link": "https://www.fsa.go.jp/singi/sustainable_finance/gijiroku/20260623.html",
-      "published": "2026-08-05T08:00:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "金融庁",
-      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年７月31日）について掲載しました。",
-      "link": "https://www.fsa.go.jp/common/conference/minister/2026b/20260731-1.html",
-      "published": "2026-08-05T08:00:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "金融庁",
-      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣臨時閣議後記者会見の概要（令和８年７月30日）について掲載しました。",
-      "link": "https://www.fsa.go.jp/common/conference/minister/2026b/20260730-1.html",
-      "published": "2026-08-05T07:59:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "金融庁",
-      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年７月28日）について掲載しました。",
-      "link": "https://www.fsa.go.jp/common/conference/minister/2026b/20260728-1.html",
-      "published": "2026-08-05T07:58:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "金融庁",
-      "title": "【イベント中止のご案内】金融経済教育イベント「ワニーサと学ぶ 未来のためのお金の教室 in旭川」の中止について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/sonota/20260713/20260713.html",
-      "published": "2026-08-05T07:00:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "デジタルアイデンティティ/VC",
-      "source": "Biometric Update",
-      "title": "Immigration enforcement drives surge in FBI DNA database",
-      "link": "https://www.biometricupdate.com/202608/immigration-enforcement-drives-surge-in-fbi-dna-database",
-      "published": "2026-08-05T04:39:33+00:00",
-      "summary": "U.S. Immigration and Customs Enforcement (ICE) may have added nearly 920,000 DNA profiles to the FBI's national criminal database in 2025, according to a Georgetown Law analysis that suggests immigrat…",
       "watches": []
     },
     {
       "theme": "Agentic Commerce",
       "source": "PYMNTS",
-      "title": "Upstart Loan Originations Jump 50% as It Preps Bank Launch",
-      "link": "https://www.pymnts.com/earnings/2026/upstart-loan-originations-jump-50percent-as-it-preps-bank-launch/",
-      "published": "2026-08-05T04:38:02+00:00",
-      "summary": "Digital lender Upstart saw loan originations jump 50% as it prepares to launch its bank. The company reported earnings Tuesday (Aug. 5) showing revenues of $365 million, a 42% increase over the same q…",
-      "watches": []
-    },
-    {
-      "theme": "デジタルアイデンティティ/VC",
-      "source": "Biometric Update",
-      "title": "Namibia steps up public outreach ahead of digital ID rollout",
-      "link": "https://www.biometricupdate.com/202608/namibia-steps-up-public-outreach-ahead-of-digital-id-rollout",
-      "published": "2026-08-05T04:30:27+00:00",
-      "summary": "Teams from Namibia's Ministry of Home Affairs, Immigration, Safety and Security have been meeting community representatives as part of an ongoing national campaign to create awareness on the imminent…",
+      "title": "Homer’s Economy Ran on Oxen, Wine and Trust",
+      "link": "https://www.pymnts.com/economy/2026/homer-economy-ran-oxen-wine-trust/",
+      "published": "2026-08-07T23:00:48+00:00",
+      "summary": "Odysseus had no Visa, no Venmo and no helpful fraud alert from Ithaca National Bank warning that a palace full of unfamiliar men was charging dinner to his household. Yet his financial life was a mess…",
       "watches": []
     },
     {
       "theme": "決済・フィンテック",
       "source": "CoinDesk",
-      "title": "Nomura’s Laser Digital backs ZIGChain for onchain private credit push in UAE",
-      "link": "https://www.coindesk.com/business/2026/08/05/noumura-s-laser-digital-backs-zigchain-for-onchain-private-credit-push-in-uae",
-      "published": "2026-08-05T04:25:04+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "CoinDesk",
-      "title": "Crypto may have institutionalized, but it still trades like a rumor mill",
-      "link": "https://www.coindesk.com/opinion/2026/08/05/crypto-may-have-institutionalized-but-it-still-trades-like-a-rumor-mill",
-      "published": "2026-08-05T04:00:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "CoinDesk",
-      "title": "Ondo Finance hires former Blockchain.com CFO Adam Schlisman",
-      "link": "https://www.coindesk.com/business/2026/08/05/ondo-finance-hires-former-blockchain-com-cfo-adam-schlisman",
-      "published": "2026-08-05T04:00:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "CoinDesk",
-      "title": "Galaxy Digital shares slip 5% after second-quarter results",
-      "link": "https://www.coindesk.com/business/2026/08/05/galaxy-digital-shares-slip-5-after-second-quarter-results",
-      "published": "2026-08-05T03:42:19+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "CoinDesk",
-      "title": "AI agent token once worth $2.4 billion ends with founder calling it dead",
-      "link": "https://www.coindesk.com/markets/2026/08/05/ai-agent-token-once-worth-usd2-4-billion-ends-with-founder-calling-it-dead",
-      "published": "2026-08-05T03:28:39+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "CoinDesk",
-      "title": "SpaceX extends decline to 11% on lockup expiration and capex spending fears",
-      "link": "https://www.coindesk.com/markets/2026/08/05/spacex-stock-drops-11-premarket-as-lockup-spending-fears-hit-first-earnings",
-      "published": "2026-08-05T03:12:08+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "CoinDesk",
-      "title": "Yellow Card raises $40 million to link banks to stablecoin processing",
-      "link": "https://www.coindesk.com/business/2026/08/05/yellow-card-raises-usd40-million-to-link-banks-to-stablecoin-processing",
-      "published": "2026-08-05T03:09:05+00:00",
-      "summary": "",
-      "watches": [
-        "機械が払うWeb"
-      ]
-    },
-    {
-      "theme": "Agentic Commerce",
-      "source": "PYMNTS",
-      "title": "AI Finds the Deal, Shoppers Still Make the Call",
-      "link": "https://www.pymnts.com/news/retail/2026/ai-finds-the-deal-shoppers-still-make-the-call/",
-      "published": "2026-08-05T03:00:53+00:00",
-      "summary": "When it comes to retail shopping, consumers are largely using artificial intelligence as a shortcut through the growing complexity of eCommerce rather than as a replacement for making their own decisi…",
-      "watches": []
-    },
-    {
-      "theme": "Agentic Commerce",
-      "source": "PYMNTS",
-      "title": "Santander’s $12 Billion Webster Bank Deal Wins Fed Approval",
-      "link": "https://www.pymnts.com/news/acquiring/2026/santanders-12-billion-webster-bank-deal-wins-fed-approval/",
-      "published": "2026-08-05T02:33:22+00:00",
-      "summary": "Santander says the Federal Reserve has approved its acquisition of Webster Bank. The $12 billion deal for the Connecticut-based Webster is now expected to close Aug. 20, Santander said in a news relea…",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "Finextra",
-      "title": "Core banking startup Maximum closes $30 million Seed round",
-      "link": "https://www.finextra.com/newsarticle/48197/core-banking-startup-maximum-closes-30-million-seed-round?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "published": "2026-08-05T02:27:00+00:00",
-      "summary": "US core banking startup Maximum has emerged from stealth with a $30 million Seed round led by CRV with participation from Pear VC, Restive, Plug and Play Ventures and Anthemis.",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "CoinDesk",
-      "title": "The $120 million Coldcard hack lights up Bitcoin's memory pool",
-      "link": "https://www.coindesk.com/daybook-us/2026/08/05/the-usd120-million-coldcard-hack-lights-up-bitcoin-s-memory-pool",
-      "published": "2026-08-05T02:20:58+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "CoinDesk",
-      "title": "Circle shares fall 3% despite earnings beat as stablecoin issuer misses on revenue",
-      "link": "https://www.coindesk.com/markets/2026/08/05/circle-shares-jump-as-earnings-beat-offsets-revenue-miss-arc-blockchain-gains-wall-street-backing",
-      "published": "2026-08-05T02:13:17+00:00",
-      "summary": "",
-      "watches": [
-        "機械が払うWeb"
-      ]
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "Finextra",
-      "title": "Cloudflare gives AI agents an identity and a wallet",
-      "link": "https://www.finextra.com/newsarticle/48196/cloudflare-gives-ai-agents-an-identity-and-a-wallet?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "published": "2026-08-05T02:10:00+00:00",
-      "summary": "Internet technology company Cloudflare is preparing for a new age of agentic commerce by giving AI agents a wallet and a stable identity to make purchases on behalf of their customers.",
-      "watches": [
-        "機械が払うWeb"
-      ]
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "CoinDesk",
-      "title": "Bitcoin, broader market fail to keep pace as global equities hit record highs",
-      "link": "https://www.coindesk.com/markets/2026/08/05/bitcoin-broader-market-fail-to-keep-pace-as-global-equities-hit-record-highs",
-      "published": "2026-08-05T02:01:15+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "金融庁",
-      "title": "金融庁の組織再編について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/20260805.html",
-      "published": "2026-08-05T01:30:00+00:00",
+      "title": "Another Bitcoin infrastructure exploit hits, this time draining Lightning payment servers",
+      "link": "https://www.coindesk.com/tech/2026/08/08/another-bitcoin-infrastructure-exploit-hits-this-time-draining-merchant-lightning-nodes",
+      "published": "2026-08-07T22:46:04+00:00",
       "summary": "",
       "watches": []
     },
     {
       "theme": "投資・株",
       "source": "東洋経済オンライン",
-      "title": "【キオクシア決算を解説】3カ月で営業利益1兆2700億円／第2四半期はさらに拡大／2026年度下期の見通しは？／自社株買いに動いた背景／推進する「長期契約（LTA）」の行方／中国企業台頭の懸念 | ビジネス | 東洋経済オンライン",
-      "link": "https://toyokeizai.net/articles/-/953922?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "published": "2026-08-05T01:00:00+00:00",
-      "summary": "半導体メモリー大手・キオクシアホールディングスが7月31日に発表した2026年度第1四半期（4〜6月期）の業績は、前年同期比28倍の営業利益1兆2700億円と急拡大した。AIブームの追い風に乗るキオ…",
+      "title": "手続き的な正統性よりもどんな価値を生み出したかが問われる 『パブリックマネジメント』を読む（下） | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/953998?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "published": "2026-08-07T22:00:00+00:00",
+      "summary": "ビジネスに効く名著のエッセンスを識者がコンパクトに解説。今回は､『パブリックマネジメント 不確実な時代の公共戦略』（マーク H.ムーア著）を砂原庸介氏が読み解きます（下編）。",
+      "watches": []
+    },
+    {
+      "theme": "投資・株",
+      "source": "東洋経済オンライン",
+      "title": "改善の兆しを見せる日本とロシアとの関係､ドイツの対ロ政策の追随はせずにバランスある外交を | キャリア・教育 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/953995?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "published": "2026-08-07T22:00:00+00:00",
+      "summary": "日本政府の対ロ外交に変化の兆しが見え始めた。7月21日、東南アジア諸国連合（ASEAN）関連外相会議出席のためマニラを訪問していた茂木敏充外相が、ロシアのラヴロフ外相と言葉を交わした。2022年2月…",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "CoinDesk",
+      "title": "New XRP Ledger amendments target $530 million in tokenized Wall Street assets",
+      "link": "https://www.coindesk.com/tech/2026/08/07/new-xrp-ledger-amendments-target-usd530-million-in-tokenized-wall-street-assets",
+      "published": "2026-08-07T18:30:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "投資・株",
+      "source": "東洋経済オンライン",
+      "title": "｢なんで､そこまでやるの？｣｢儲かるの？｣｢何が楽しい？｣祭りの実行委員長だけが知る\"舞台裏\" | キャリア・教育 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/952790?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "published": "2026-08-07T18:00:00+00:00",
+      "summary": "本日開催｢笠間納涼盆踊り花火大会｣の実行委員長をつとめる､気鋭のプロデューサー･安達勇人氏。｢祭りづくり｣の裏側を､赤裸々に語ります。",
+      "watches": []
+    },
+    {
+      "theme": "投資・株",
+      "source": "東洋経済オンライン",
+      "title": "ADHDの子に必要なのは\"しつけ\"ではなかった 1万人以上の脳を診た脳内科医が導き出す､症状が半減する｢生活習慣3つ｣ | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/951728?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "published": "2026-08-07T17:30:00+00:00",
+      "summary": "癇癪（かんしゃく）､多動､不注意……ADHDの子どもの困った症状に､叱ったりしつけで対応しようとしていないでしょうか。1万人以上の脳を診てきた脳内科医が導き出した答えは､驚くほどシンプルな｢3つの生…",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "CoinDesk",
+      "title": "Bitcoin holders risk losing real BTC if they sell coins from BIP-110 fork, says developer",
+      "link": "https://www.coindesk.com/tech/2026/08/08/bitcoin-holders-risk-losing-real-btc-if-they-sell-coins-from-bip-110-fork-says-developer",
+      "published": "2026-08-07T17:30:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "投資・株",
+      "source": "東洋経済オンライン",
+      "title": "｢モズクは酢の物｣と思っている人が知らない\"意外な食べ方\"､世界が注目する｢最強海藻｣で減塩＆大満足の超簡単レシピ | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/954191?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "published": "2026-08-07T17:00:00+00:00",
+      "summary": "健康志向が高まる昨今､再注目されている｢モズク｣。実は日本が誇る伝統的な海藻でありながら､その奥深い魅力は意外と知られていません。カンタン調理で現代の食卓にもぴったりなモズクの多彩な楽しみ方､あなた…",
+      "watches": []
+    },
+    {
+      "theme": "投資・株",
+      "source": "東洋経済オンライン",
+      "title": "〈書評〉『｢ノーマル｣の誕生』『超知能AIをつくれば人類は絶滅する』『インフレ日本の安い賃金』 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/953997?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "published": "2026-08-07T17:00:00+00:00",
+      "summary": "経営者､ビジネスパーソンのための東洋経済書評。今回の3冊は『｢ノーマル｣の誕生』（サラ･チェイニー 著）､『超知能AIをつくれば人類は絶滅する』（エリーザー･ユドコウスキー､ネイト･ソアレス 著）､…",
+      "watches": []
+    },
+    {
+      "theme": "投資・株",
+      "source": "東洋経済オンライン",
+      "title": "いよいよ《清須会議》が始まった！信長の後継はいったい誰なのか…秀吉がとった\"なかなか強か\"な戦略 | キャリア・教育 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/952281?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "published": "2026-08-07T16:30:00+00:00",
+      "summary": "本能寺の変後､戦国時代の行方を左右する｢清須会議｣が始まりました。史実とその舞台裏に迫ります。",
+      "watches": []
+    },
+    {
+      "theme": "投資・株",
+      "source": "東洋経済オンライン",
+      "title": "結婚して家庭を持つのがまだ標準？ ｢推し活で休む｣と言いづらい単身者､入院も老後も家族頼みの社会 | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/953827?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "published": "2026-08-07T16:00:00+00:00",
+      "summary": "一人暮らしや\"ソロ活\"が身近になった現代。それでも｢結婚して家族を持つ｣が人生の標準形､という価値観はいまだ根強いままです。家族像や幸せの\"普通\"とは何か､そしてソロで生きる人々に社会は本当に優しい…",
+      "watches": []
+    },
+    {
+      "theme": "投資・株",
+      "source": "東洋経済オンライン",
+      "title": "アンソロピックの最強AI｢ミュトス｣はインターネットの安全性を根底から覆す 目先の脅威は小さくても将来は… | 政治・経済・投資 | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/953661?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "published": "2026-08-07T16:00:00+00:00",
+      "summary": "アンソロピックのAIモデル｢Claude Mythos Preview（クロード･ミュトス･プレビュー）｣が､広く使われているデジタル暗号規格の弱体化版に脆弱性を発見。AIの進化がサイバーセキュリテ…",
+      "watches": []
+    },
+    {
+      "theme": "投資・株",
+      "source": "東洋経済オンライン",
+      "title": "｢決定的にいい人ではなく､致命的に悪い人ではない｣43歳女医は出産の焦りを手放し､米国在住48歳との\"別居婚\"を選んだ | ライフ | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/953643?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "published": "2026-08-07T15:30:00+00:00",
+      "summary": "35歳以上の\"晩婚さん\"たちが歩む結婚への道は､一筋縄ではいきません。今回は､国境を超えた遠距離恋愛を経て婚約に至った祐子さんの物語を紹介します。自分らしい幸せの形とは何か､一緒に考えてみませんか。",
+      "watches": []
+    },
+    {
+      "theme": "Agentic Commerce",
+      "source": "PYMNTS",
+      "title": "Harvey Targets $15.5 Billion Valuation as Revenue Surges Past $350 Million",
+      "link": "https://www.pymnts.com/news/investment-tracker/2026/harvey-targets-15-5-billion-valuation-as-revenue-surges-past-350-million/",
+      "published": "2026-08-07T14:51:22+00:00",
+      "summary": "Legal artificial intelligence (AI) startup Harvey is in talks to raise $500 million at a $15.5 billion valuation, including the investment, The Information reported Friday (Aug. 7), citing an unnamed…",
+      "watches": []
+    },
+    {
+      "theme": "Agentic Commerce",
+      "source": "PYMNTS",
+      "title": "CarParts.com and CarGurus Turn Proprietary Data Into Moats",
+      "link": "https://www.pymnts.com/earnings/2026/carparts-com-and-cargurus-turn-proprietary-data-into-moats/",
+      "published": "2026-08-07T14:34:39+00:00",
+      "summary": "CarParts.com and CarGurus are each leveraging their own proprietary data to differentiate their platforms from competitors, executives at the two companies said in their Thursday (Aug. 6) earnings rep…",
+      "watches": []
+    },
+    {
+      "theme": "Agentic Commerce",
+      "source": "PYMNTS",
+      "title": "Consumers Cut Extras as Credit Card Debt Nears a Record",
+      "link": "https://www.pymnts.com/consumer-finance/2026/consumers-cut-extras-as-credit-card-debt-nears-a-record/",
+      "published": "2026-08-07T14:06:58+00:00",
+      "summary": "The June credit report indicates that the checkout total can keep rising even when the consumer’s financial cushion is getting thinner. Consumer credit expanded at a 3.3% seasonally adjusted annual ra…",
+      "watches": []
+    },
+    {
+      "theme": "Agentic Commerce",
+      "source": "PYMNTS",
+      "title": "AI Is Bringing Retailers Their Best Customers but Not Closing the Sale",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-is-bringing-retailers-their-best-customers-not-closing-sales/",
+      "published": "2026-08-07T13:15:42+00:00",
+      "summary": "Retailers this quarter are reporting where artificial intelligence has actually changed how consumers shop, and where it has not. Etsy CEO Kruti Patel Goyal told analysts during a second-quarter earni…",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "ペイメントナビ",
+      "title": "エアウォレットで「モンストWebショップ」とタイアップキャンペーン（RMB）",
+      "link": "https://paymentnavi.com/paymentnews/179010.html",
+      "published": "2026-08-07T13:00:20+00:00",
+      "summary": "2026年8月8日7:00（JST） 【日本】リクルートと三菱UFJ銀行が共同出資するリクルートMUFGビジネス（RMB、日本・東京）は、提供する送金アプリ「エアウォレット」において、MIXIが提供するひっぱりハンティン […] The post エアウォレットで「モンストWebショップ」とタイアップキャンペーン（RMB） first appeared on ペイメントナビ .",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "ペイメントナビ",
+      "title": "法人カードで年会費無料・クレカ紐付け不要のETCカードをリリース（UPSIDER）",
+      "link": "https://paymentnavi.com/paymentnews/179002.html",
+      "published": "2026-08-07T13:00:05+00:00",
+      "summary": "2026年8月8日7:00（JST） 【日本】UPSIDER（日本・東京）は、AIを活用した法人カード「UPSIDER」において、新たに年会費無料のETCカードの提供を開始した。 UPSIDERの管理画面から、ETCカー […] The post 法人カードで年会費無料・クレカ紐付け不要のETCカードをリリース（UPSIDER） first appeared on ペイメントナビ .",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "CoinDesk",
+      "title": "Trump Media pulls back from crypto, scraps Crypto.com's CRO token treasury deal",
+      "link": "https://www.coindesk.com/business/2026/08/07/trump-media-pulls-back-from-crypto-scraps-crypto-com-cro-treasury-deal",
+      "published": "2026-08-07T12:13:21+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "Agentic Commerce",
+      "source": "PYMNTS",
+      "title": "QVC Group Emerges From Bankruptcy With $600 Million Asset-Backed Facility",
+      "link": "https://www.pymnts.com/news/retail/2026/qvc-group-emerges-from-bankruptcy-with-600-million-dollar-asset-backed-facility/",
+      "published": "2026-08-07T12:04:34+00:00",
+      "summary": "QVC Group, the live social shopping company whose brands include QVC and HSN, emerged from bankruptcy with its debt reduced by more than $5 billion, access to a new $600 million asset-based lending fa…",
+      "watches": []
+    },
+    {
+      "theme": "デジタルアイデンティティ/VC",
+      "source": "Biometric Update",
+      "title": "From behavior to payment: Visa builds trust across the customer lifecycle",
+      "link": "https://www.biometricupdate.com/202608/from-behavior-to-payment-visa-builds-trust-across-the-customer-lifecycle",
+      "published": "2026-08-07T11:30:14+00:00",
+      "summary": "Visa’s agreement to acquire BioCatch for $2.4 billion raises an important strategic question: Why would a global payments network invest so heavily in behavioral and device intelligence? The answer li…",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "CoinDesk",
+      "title": "Trump-Backed American Bitcoin director Justin Mateen buys nearly $2 million of ABTC stock",
+      "link": "https://www.coindesk.com/business/2026/08/07/trump-backed-american-bitcoin-director-justin-mateen-buys-nearly-usd2-million-of-abtc-stock",
+      "published": "2026-08-07T11:20:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "総務省",
+      "title": "令和8年熊本地震に関する被害状況等について（第38報）",
+      "link": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu01_000721.html",
+      "published": "2026-08-07T11:00:00+00:00",
+      "summary": "令和8年熊本地震に関する被害状況等について（第38報）",
+      "watches": []
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "総務省",
+      "title": "令和8年8月8日付 総務省人事",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01kanbo01_02001172.html",
+      "published": "2026-08-07T11:00:00+00:00",
+      "summary": "令和8年8月8日付 総務省人事",
+      "watches": []
+    },
+    {
+      "theme": "Agentic Commerce",
+      "source": "PYMNTS",
+      "title": "Splitit and 1stMILE Unlock Card-Linked Installments for Auto Repairs",
+      "link": "https://www.pymnts.com/bnpl/2026/splitit-and-1stmile-unlock-card-linked-installments-for-auto-repairs/",
+      "published": "2026-08-07T10:18:06+00:00",
+      "summary": "Automotive service providers that use 1stMILE’s automotive commerce platform can now offer their customers Splitit’s flexible point-of-sale installment payments. With the new 1stMILE Buy Now, Pay Late…",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "CoinDesk",
+      "title": "U.S. widens Iran crypto crackdown with sanctions on two exchanges",
+      "link": "https://www.coindesk.com/policy/2026/08/07/u-s-widens-iran-crypto-crackdown-with-sanctions-on-two-exchanges",
+      "published": "2026-08-07T09:42:44+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "Agentic Commerce",
+      "source": "PYMNTS",
+      "title": "Social Engineering Scam Breaches Levi Strauss Company Files",
+      "link": "https://www.pymnts.com/cybersecurity/2026/social-engineering-scam-breaches-levi-strauss-company-files/",
+      "published": "2026-08-07T09:22:27+00:00",
+      "summary": "Levi Strauss & Co. has disclosed that an unauthorized third party accessed company files through a social engineering scam, according to the company’s Friday (Aug. 7) filing with the Securities and Ex…",
+      "watches": []
+    },
+    {
+      "theme": "デジタルアイデンティティ/VC",
+      "source": "Biometric Update",
+      "title": "Why deepfake detection is becoming trust infrastructure",
+      "link": "https://www.biometricupdate.com/202608/why-deepfake-detection-is-becoming-trust-infrastructure",
+      "published": "2026-08-07T09:17:01+00:00",
+      "summary": "For many, the word “ deepfake ” still has a twinge of novelty about it – a hint of science fiction. But the cute era of generative AI is over, as criminals leverage it to create fake identities that a…",
+      "watches": []
+    },
+    {
+      "theme": "Agentic Commerce",
+      "source": "PYMNTS",
+      "title": "Wall Street’s New Cybersecurity Threat Starts With a Phone Call",
+      "link": "https://www.pymnts.com/cybersecurity/2026/wall-streets-new-cybersecurity-threat-starts-with-a-phone-call/",
+      "published": "2026-08-07T09:11:09+00:00",
+      "summary": "As banks and investment firms move more operations into cloud-based identity platforms, collaboration suites and SaaS ecosystems, attackers are no longer trying to breach the network. They’re logging…",
+      "watches": []
+    },
+    {
+      "theme": "Agentic Commerce",
+      "source": "PYMNTS",
+      "title": "Airbnb Says AI Is Driving Faster Growth, Higher Bookings and Better Margins",
+      "link": "https://www.pymnts.com/earnings/2026/airbnb-says-ai-is-driving-faster-growth-higher-bookings-and-better-margins/",
+      "published": "2026-08-07T08:34:49+00:00",
+      "summary": "Airbnb’s push to reinvent itself as an AI-first travel platform is beginning to show up in its financial results, executives said on a Q2 earnings call. The travel platform beat its own expectations o…",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "金融庁",
+      "title": "人事異動（令和８年８月７日付）について公表しました。",
+      "link": "https://www.fsa.go.jp/common/about/jinji/index.html",
+      "published": "2026-08-07T08:15:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "デジタルアイデンティティ/VC",
+      "source": "Biometric Update",
+      "title": "Brazil age assurance challenge overlooks privacy-preserving options",
+      "link": "https://www.biometricupdate.com/202608/brazil-age-assurance-challenge-overlooks-privacy-preserving-options",
+      "published": "2026-08-07T08:05:52+00:00",
+      "summary": "Where there are online safety laws, there is litigation aiming to curb them. So it goes in Brazil, where the country’s rules requiring biometric verification for age assurance to access selected onlin…",
+      "watches": []
+    },
+    {
+      "theme": "デジタルアイデンティティ/VC",
+      "source": "Biometric Update",
+      "title": "Post-quantum identity expands beyond cryptography",
+      "link": "https://www.biometricupdate.com/202608/post-quantum-identity-expands-beyond-cryptography",
+      "published": "2026-08-07T08:03:28+00:00",
+      "summary": "As governments and enterprises prepare for practical quantum computing, the focus has largely been on post-quantum cryptography. IBM is targeting 2029 for the launch of a large-scale, fault-tolerant q…",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "金融庁",
+      "title": "ＳＮＳ等におけるなりすまし詐欺広告に関する対策の強化について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20260807/20260807.html",
+      "published": "2026-08-07T08:00:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "CoinDesk",
+      "title": "BitMEX sale collapsed as buyers balked at founder ownership and shrinking business",
+      "link": "https://www.coindesk.com/business/2026/07/31/bitmex-sale-collapsed-as-buyers-balked-at-founder-ownership-and-shrinking-business",
+      "published": "2026-08-07T07:53:56+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "CoinDesk",
+      "title": "Bybit sues North Korea and Lazarus Group over $1.5 billion hack, secures asset freeze",
+      "link": "https://www.coindesk.com/policy/2026/08/07/bybit-sues-north-korea-and-lazarus-group-over-usd1-5-billion-hack-secures-asset-freeze",
+      "published": "2026-08-07T07:32:41+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "金融庁",
+      "title": "「主要行等向けの総合的な監督指針」等の一部改正（案）について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20260807-2/20260807-2.html",
+      "published": "2026-08-07T07:00:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "CoinDesk",
+      "title": "OKX's Rafique doubts Clarity Act will pass, warns optimism is already priced into bitcoin",
+      "link": "https://www.coindesk.com/policy/2026/08/04/okx-s-rafique-doubts-clarity-act-will-pass-warns-optimism-is-already-priced-into-bitcoin",
+      "published": "2026-08-07T06:22:44+00:00",
+      "summary": "",
       "watches": []
     },
     {
       "theme": "決済・フィンテック",
       "source": "Finextra",
-      "title": "Starling bundles eSims into mobile app",
-      "link": "https://www.finextra.com/newsarticle/48195/starling-bundles-esims-into-mobile-app?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "published": "2026-08-05T00:53:00+00:00",
-      "summary": "Starling has become the latest bank to bundle eSim plans into its mobile app, giving the bank’s retail customers competitive data-roaming plans when travelling abroad",
+      "title": "Financial data group ION missed rent payments on three offices - FT",
+      "link": "https://www.finextra.com/newsarticle/48214/financial-data-group-ion-missed-rent-payments-on-three-offices---ft?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "published": "2026-08-07T05:20:00+00:00",
+      "summary": "Financial data giant ION Investment Group missed rent payments on offices in three countries this year, according to the Financial Times.",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "PaymentsDive",
+      "title": "Same-day ACH payments swell in Q2",
+      "link": "https://www.paymentsdive.com/news/same-day-ach-payments-swell-in-q2/827287/",
+      "published": "2026-08-07T04:37:00+00:00",
+      "summary": "Nacha attributes the growth to financial firms’ increasing demand for faster payments.",
+      "watches": []
+    },
+    {
+      "theme": "デジタルアイデンティティ/VC",
+      "source": "Biometric Update",
+      "title": "Smarter stadium ingress reshapes venue security and fan experience",
+      "link": "https://www.biometricupdate.com/202608/smarter-stadium-ingress-reshapes-venue-security-and-fan-experience",
+      "published": "2026-08-07T04:31:12+00:00",
+      "summary": "Stadiums are tightening security as new UK rules take effect, with Liverpool FC shifting to full‑search entry and reworking ingress to balance safety with fan experience. Technology vendors are pushin…",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "PaymentsDive",
+      "title": "Opening the Fed’s payment rails",
+      "link": "https://www.paymentsdive.com/news/opening-the-feds-payment-rails/827005/",
+      "published": "2026-08-07T04:09:00+00:00",
+      "summary": "“Supervision will need to answer practical questions: what operational resilience should be required before a participant touches core payment infrastructure?” wonders an SRM industry consultant.",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "PaymentsDive",
+      "title": "Augustus aims to speed payments",
+      "link": "https://www.paymentsdive.com/news/fdic-approves-augustus-bank-application-deposit-insurance-ai-clearing/827138/",
+      "published": "2026-08-07T04:08:00+00:00",
+      "summary": "The company received FDIC approval in its quest to create a bank that moves beyond the legacy approach to settlements.",
+      "watches": []
+    },
+    {
+      "theme": "デジタルアイデンティティ/VC",
+      "source": "Biometric Update",
+      "title": "Itsme says shared identity infrastructure can reduce cost, fraud and friction",
+      "link": "https://www.biometricupdate.com/202608/itsme-says-shared-identity-infrastructure-can-reduce-cost-fraud-and-friction",
+      "published": "2026-08-07T04:04:04+00:00",
+      "summary": "The local can be universal and vice versa. In recent conference presentations from Itsme, the Belgian digital identity platform shared learnings as it expands into the Netherlands in preparation for t…",
       "watches": []
     },
     {
       "theme": "決済・フィンテック",
       "source": "Finextra",
-      "title": "Rabobank to invest €2 billion in building IT framework for AI",
-      "link": "https://www.finextra.com/newsarticle/48194/rabobank-to-invest-2-billion-in-building-it-framework-for-ai?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "published": "2026-08-05T00:04:00+00:00",
-      "summary": "Rabobank is to invest €2 billion in stengthening its IT and data platforms for a new wave of artificial intelligence applications.",
+      "title": "EBA’s ESG risk dashboard indicates improvements in climate-related data availability",
+      "link": "https://www.finextra.com/newsarticle/48213/ebas-esg-risk-dashboard-indicates-improvements-in-climate-related-data-availability?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "published": "2026-08-07T03:59:00+00:00",
+      "summary": "The European Banking Authority (EBA) published its 2025 ESG risk dashboard on Thursday, showing improvements in access and quality of climate-related data.",
       "watches": []
     },
     {
-      "theme": "Agentic Commerce",
-      "source": "PYMNTS",
-      "title": "Payment Choice Now Defines The New American Shopper",
-      "link": "https://www.pymnts.com/consumer-insights/2026/payment-choice-now-defines-the-new-american-shopper/",
-      "published": "2026-08-04T23:03:18+00:00",
-      "summary": "American shoppers aren’t waiting for retail to catch up. They’re already using mobile devices and AI to find products, compare choices and decide where to spend. Their shopping habits are outpacing ma…",
+      "theme": "デジタルアイデンティティ/VC",
+      "source": "Biometric Update",
+      "title": "EES faces more operational constraints at checkpoints",
+      "link": "https://www.biometricupdate.com/202608/ees-faces-more-operational-constraints-at-checkpoints",
+      "published": "2026-08-07T03:37:38+00:00",
+      "summary": "The biometric Entry/Exit System (EES) which is live at several airports across the Schengen zone is said to be facing more operational challenges at border points as queues grow. Sometimes, authoritie…",
       "watches": []
     },
     {
-      "theme": "Agentic Commerce",
-      "source": "PYMNTS",
-      "title": "Quantifind Raises $200 Million to Find the Fraudster in the Financial Chain",
-      "link": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/quantifind-raises-200-million-to-find-the-fraudster-in-the-financial-chain/",
-      "published": "2026-08-04T23:02:59+00:00",
-      "summary": "Watch more: Need to Know With Quantifind’s Ari Tuchman An atomic physicist goes looking for the molecule that can reveal a buried land mine before someone steps on it. Years later, he is helping banks…",
+      "theme": "デジタルアイデンティティ/VC",
+      "source": "Biometric Update",
+      "title": "Sri Lanka advances DPI plans with UNDP, development partners",
+      "link": "https://www.biometricupdate.com/202608/sri-lanka-advances-dpi-plans-with-undp-development-partners",
+      "published": "2026-08-07T03:11:06+00:00",
+      "summary": "Sri Lanka is advancing its digital public infrastructure (DPI) agenda through discussions with the United Nations Development Programme (UNDP) and international development partners on governance, inv…",
       "watches": []
     },
     {
-      "theme": "Agentic Commerce",
-      "source": "PYMNTS",
-      "title": "Member Behavior Gives Credit Unions an Early Warning System",
-      "link": "https://www.pymnts.com/credit-unions/2026/member-behavior-gives-credit-unions-an-early-warning-system/",
-      "published": "2026-08-04T23:01:39+00:00",
-      "summary": "Trust has become the starting point, rather than the finish line. Credit unions continue to enjoy a reputation for personal service and strong member relationships, but that goodwill does not always d…",
+      "theme": "デジタルアイデンティティ/VC",
+      "source": "Biometric Update",
+      "title": "Glide brings SIM-based authentication to all major US carriers",
+      "link": "https://www.biometricupdate.com/202608/glide-brings-sim-based-authentication-to-all-major-us-carriers",
+      "published": "2026-08-07T03:02:48+00:00",
+      "summary": "Glide.id has launched public beta availability of its MagicalAuth platform across AT&T, T-Mobile and Verizon, making SIM-based cryptographic authentication available nationwide for iOS and Android use…",
       "watches": []
     },
     {
-      "theme": "Agentic Commerce",
-      "source": "PYMNTS",
-      "title": "Payment Friction Costs Middle Market Firms Nearly 2% of Annual Revenue",
-      "link": "https://www.pymnts.com/digital-payments/2026/payment-friction-costs-middle-market-firms-nearly-2percent-of-annual-revenue/",
-      "published": "2026-08-04T23:00:53+00:00",
-      "summary": "Payment friction rarely arrives as one clearly identifiable expense. That’s probably why most executives think about payment friction as an inconvenience and not a hidden-in-plain-sight margin and rev…",
+      "theme": "デジタルアイデンティティ/VC",
+      "source": "Biometric Update",
+      "title": "Unit 42 finds attacks targeting Google-synced passkeys on Windows",
+      "link": "https://www.biometricupdate.com/202608/unit-42-finds-attacks-targeting-google-synced-passkeys-on-windows",
+      "published": "2026-08-07T03:01:44+00:00",
+      "summary": "Researchers at Palo Alto Networks' Unit 42 have identified three attacks against Google Password Manager's synced passkeys on Windows, highlighting implementation risks in cloud-synchronized passkeys…",
       "watches": []
     },
     {
-      "theme": "Agentic Commerce",
-      "source": "PYMNTS",
-      "title": "AP Automation Can’t Fix What It Can’t Connect",
-      "link": "https://www.pymnts.com/back-office/accounts-payable/2026/ap-automation-cant-fix-what-it-cant-connect/",
-      "published": "2026-08-04T23:00:16+00:00",
-      "summary": "Accounts payable has no shortage of automation. However, the July edition of the Business Payments Tracker® Series, a PYMNTS Intelligence collaboration with WEX, revealed that functionality alone cann…",
+      "theme": "決済・フィンテック",
+      "source": "金融庁",
+      "title": "採用,職員を募集しています。（金融モニタリング業務に従事する職員【弁護士または行政書士】）",
+      "link": "https://www.fsa.go.jp/common/recruit/r7/soumo-13/soumo-13.html",
+      "published": "2026-08-07T03:00:00+00:00",
+      "summary": "",
       "watches": []
     },
     {
-      "theme": "Agentic Commerce",
-      "source": "PYMNTS",
-      "title": "Why Buy Now, Pay Later Was Never Just About Credit",
-      "link": "https://www.pymnts.com/bnpl/2026/why-buy-now-pay-later-was-never-just-about-credit/",
-      "published": "2026-08-04T23:00:13+00:00",
-      "summary": "I thought that would get your attention. The tale of two Lucys will make my point. Meet 22-year-old Gen Z Lucy. She’s buying a $120 pair of shoes, and using a BNPL provider, is able to split the tab i…",
+      "theme": "決済・フィンテック",
+      "source": "Finextra",
+      "title": "FDIC aims to establish standards body to certify banking services providers - Bloomberg Law",
+      "link": "https://www.finextra.com/newsarticle/48212/fdic-aims-to-establish-standards-body-to-certify-banking-services-providers---bloomberg-law?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "published": "2026-08-07T02:15:00+00:00",
+      "summary": "The Federal Deposit Insurance Corp. (FDIC) is working with industry leaders to establish an independent standards committee to certify banks' fintech partners.",
       "watches": []
     },
     {
-      "theme": "Agentic Commerce",
-      "source": "PYMNTS",
-      "title": "55% of Banks Are Building a Stronger Database for Payments",
-      "link": "https://www.pymnts.com/commerce/2026/55percent-of-banks-are-building-a-stronger-data-base-for-payments/",
-      "published": "2026-08-04T23:00:08+00:00",
-      "summary": "Issuer processing is moving closer to the moment when payment data becomes a decision, giving financial institutions a clearer path to approve more legitimate purchases and manage risk more precisely.…",
+      "theme": "決済・フィンテック",
+      "source": "Finextra",
+      "title": "Wero pushes Luxembourg launch to September",
+      "link": "https://www.finextra.com/newsarticle/48210/wero-pushes-luxembourg-launch-to-september?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "published": "2026-08-07T01:35:00+00:00",
+      "summary": "Pan-European digital wallet Wero changed its official launch in Luxembourg from 1 July to 1 September 2026, citing regional alignment as the reason.",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "ペイメントナビ",
+      "title": "「楽天カード 進撃の巨人 超大型巨人デザイン」の申込受付・発行へ（楽天カード）",
+      "link": "https://paymentnavi.com/paymentnews/179343.html",
+      "published": "2026-08-07T00:15:26+00:00",
+      "summary": "2026年8月7日18:15（JST） 【日本】楽天カードは、TVアニメ「進撃の巨人」とコラボレーションしたデザインカード「楽天カード 進撃の巨人デザイン」で、新たに「楽天カード 進撃の巨人 超大型巨人デザイン」の申込受 […] The post 「楽天カード 進撃の巨人 超大型巨人デザイン」の申込受付・発行へ（楽天カード） first appeared on ペイメントナビ .",
       "watches": []
     },
     {
@@ -328,197 +511,477 @@
       "source": "デジタル庁",
       "title": "シンガポール共和国とデジタル分野における協力覚書を取り交わしました",
       "link": "https://www.digital.go.jp/news/eecd50a5-30ee-46df-8438-04d2acde5733",
-      "published": "2026-08-04T21:58:44+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "投資・株",
-      "source": "東洋経済オンライン",
-      "title": "｢虫の目｣｢鳥の目｣｢魚の目｣…同じ情報のインプットからまったく違う答えを導き出す人が\"3つの目\"で見ている景色 | キャリア・教育 | 東洋経済オンライン",
-      "link": "https://toyokeizai.net/articles/-/952284?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "published": "2026-08-04T21:00:00+00:00",
-      "summary": "同じ情報を受け取っても､斬新な意見を生み出せる人がいます。その秘密は｢虫の目｣｢鳥の目｣｢魚の目｣という3つの視点にあります。本当の成長や発見は､問いを持ち続け､感情や流れに目を向けることから始まる…",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "デジタル庁",
-      "title": "地域幸福度（Well-Being）指標を活用したまちづくりのデザインを学ぶ体験ワークショップの開催について掲載しました",
-      "link": "https://www.digital.go.jp/policies/digital_garden_city_nation/well-being",
-      "published": "2026-08-04T21:00:00+00:00",
+      "published": "2026-08-06T22:43:31+00:00",
       "summary": "",
       "watches": []
     },
     {
       "theme": "決済・フィンテック",
       "source": "デジタル庁",
-      "title": "企画競争：令和8年度公共サービスメッシュ（自治体内情報活用サービス）を介した公共SaaS間のデータ連携に係る調査研究を掲載しました",
+      "title": "SNS等におけるなりすまし詐欺広告に関する対策強化のための7府省庁合同要請の実施",
+      "link": "https://www.digital.go.jp/news/b96e34b8-0af0-4fe3-b6b5-2191726c8cc5",
+      "published": "2026-08-06T21:00:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "デジタル庁",
+      "title": "職員の個人情報の漏えいについて",
+      "link": "https://www.digital.go.jp/news/6d720c40-a064-4e48-a698-c8123ba53299",
+      "published": "2026-08-06T21:00:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "デジタル庁",
+      "title": "地方公共団体の基幹業務システムの標準仕様書についての全体バージョン第2.0版以降（人口動態調査事務システム及び火葬等許可システムについては第3.0版以降）の版数のものを示した資料を更新しました",
+      "link": "https://www.digital.go.jp/policies/local_governments/specification",
+      "published": "2026-08-06T21:00:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "デジタル庁",
+      "title": "令和8年8月7日付デジタル庁幹部一覧を掲載しました",
+      "link": "https://www.digital.go.jp/about/member",
+      "published": "2026-08-06T21:00:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "デジタル庁",
+      "title": "令和7年度職員の給与の男女の差異の情報公表の掲載および女性の職業生活における活躍の推進に関する法律に基づく情報の公表資料を更新しました",
+      "link": "https://www.digital.go.jp/about/women-and-work-life-balance-action-plan",
+      "published": "2026-08-06T21:00:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "デジタル庁",
+      "title": "中途採用（専門人材）の採用イベント情報を掲載しました",
+      "link": "https://www.digital.go.jp/recruitment/career",
+      "published": "2026-08-06T21:00:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "デジタル庁",
+      "title": "地方公共団体情報システムにおける文字の標準化に係る「追加文字行政事務標準明朝フォント」を掲載しました",
+      "link": "https://www.digital.go.jp/policies/local_governments/character-specification",
+      "published": "2026-08-06T21:00:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "デジタル庁",
+      "title": "JP PINTの「グローバルの取組」および「民間事業者の取組」等を更新しました",
+      "link": "https://www.digital.go.jp/policies/electronic_invoice",
+      "published": "2026-08-06T21:00:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "デジタル庁",
+      "title": "企画競争：令和8年度行政人材採用（新卒採用）強化のためのパンフレット作成業務を掲載しました",
       "link": "https://www.digital.go.jp/procurement",
-      "published": "2026-08-04T21:00:00+00:00",
+      "published": "2026-08-06T21:00:00+00:00",
       "summary": "",
       "watches": []
     },
     {
       "theme": "決済・フィンテック",
-      "source": "デジタル庁",
-      "title": "調達仕様書等の意見招請に対する回答：「令和8年度DWS／MWS更改の設計・開発」を掲載しました",
-      "link": "https://www.digital.go.jp/procurement/invitation-answer",
-      "published": "2026-08-04T21:00:00+00:00",
+      "source": "日本銀行",
+      "title": "コール市場残高（7月）",
+      "link": "http://www.boj.or.jp/statistics/market/short/call/call.xlsx",
+      "published": "2026-08-06T21:00:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "日本銀行",
+      "title": "消費活動指数",
+      "link": "http://www.boj.or.jp/research/research_data/cai/index.htm",
+      "published": "2026-08-06T20:00:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "Finextra",
+      "title": "MoonPay launches stablecoin platform for businesses",
+      "link": "https://www.finextra.com/newsarticle/48208/moonpay-launches-stablecoin-platform-for-businesses?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "published": "2026-08-06T15:01:00+00:00",
+      "summary": "Crypto outfit MoonPay has launched a unified stablecoin infrastructure suite for businesses.",
+      "watches": [
+        "機械が払うWeb"
+      ]
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "Finextra",
+      "title": "Google Wallet adds supervised balances for kids",
+      "link": "https://www.finextra.com/newsarticle/48211/google-wallet-adds-supervised-balances-for-kids?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "published": "2026-08-06T15:01:00+00:00",
+      "summary": "Google Wallet is now letting parents in the US set up secure balances for children under 18.",
+      "watches": []
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "McKinsey Insights",
+      "title": "How to close the agentic adoption gap",
+      "link": "https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/how-to-close-the-agentic-adoption-gap",
+      "published": "2026-08-06T15:00:00+00:00",
+      "summary": "At their core, AI transformations are a reinvention of how work gets done. This requires change leadership, not just change management.",
+      "watches": [
+        "機械が払うWeb"
+      ]
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "McKinsey Insights",
+      "title": "AI fluency: The next foundation of US economic competitiveness",
+      "link": "https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/ai-fluency-the-next-foundation-of-us-economic-competitiveness",
+      "published": "2026-08-06T15:00:00+00:00",
+      "summary": "AI is advancing faster than organizations can adapt. Reaching the next productivity frontier will depend on workers across the economy acquiring the needed habits and skills.",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "日本銀行",
+      "title": "オペレーション（7月）",
+      "link": "http://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2607.xlsx",
+      "published": "2026-08-06T14:50:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "日本銀行",
+      "title": "マネタリーベースと日本銀行の取引（7月）",
+      "link": "http://www.boj.or.jp/statistics/boj/other/mbt/mbt2607.pdf",
+      "published": "2026-08-06T14:50:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "日本銀行",
+      "title": "日本銀行の対政府取引（7月）",
+      "link": "http://www.boj.or.jp/statistics/boj/other/tseifu/release/2026/seifu2607.pdf",
+      "published": "2026-08-06T14:50:00+00:00",
       "summary": "",
       "watches": []
     },
     {
       "theme": "決済・フィンテック",
       "source": "ペイメントナビ",
-      "title": "「アトカラ」で最大36回まで顧客分割手数料無料「Samsung Galaxy特別プラン」開始（GMO-PG/GMO-PS/三井住友カード）",
-      "link": "https://paymentnavi.com/paymentnews/178770.html",
-      "published": "2026-08-04T20:38:59+00:00",
-      "summary": "2026年8月5日14:38（JST） 【日本】GMOペイメントゲートウェイ（GMO-PG）とGMOペイメントサービス（GMO-PS）、三井住友カード（いずれも日本・東京）が運営する後払いサービスの「アトカラ」は、202 […] The post 「アトカラ」で最大36回まで顧客分割手数料無料「Samsung Galaxy特別プラン」開始（GMO-PG/GMO-PS/三井住友カード） first…",
+      "title": "9月25日無料セミナー「ペイメント・セキュリティフォーラム2026 Fall」開催、巧妙化する不正に対応する次世代のセキュリティ対策は？",
+      "link": "https://paymentnavi.com/paymentnews/179045.html",
+      "published": "2026-08-06T14:35:57+00:00",
+      "summary": "2026年8月7日8:35（JST） 【日本】TIプランニングは、2026年9月25日（金）に決済・カードセキュリティ関係のイベントである「ペイメント・セキュリティフォーラム2026 Spring」を品川フロントビル会議 […] The post 9月25日無料セミナー「ペイメント・セキュリティフォーラム2026 Fall」開催、巧妙化する不正に対応する次世代のセキュリティ対策は？ first a…",
       "watches": []
     },
     {
       "theme": "決済・フィンテック",
       "source": "ペイメントナビ",
-      "title": "マツダ スタジアムで「JCBカードナイター2026」を開催（JCB）",
-      "link": "https://paymentnavi.com/paymentnews/179005.html",
-      "published": "2026-08-04T20:35:01+00:00",
-      "summary": "2026年8月5日14:35（JST） 【日本】 ジェーシービー (JCB、日本・東京)は、2026年8月5日に、広島東洋カープ（広島県）の本拠地マツダ スタジアムで、「JCBカードナイター」を開催する。 また、JCBカ […] The post マツダ スタジアムで「JCBカードナイター2026」を開催（JCB） first appeared on ペイメントナビ .",
-      "watches": []
-    },
-    {
-      "theme": "投資・株",
-      "source": "東洋経済オンライン",
-      "title": "ケニアの大繁盛女性店主に学ぶ考え方｢観光客と地元客で値段が違う？｣｟視点の移動｠で人類学的に物を売る方法 | キャリア・教育 | 東洋経済オンライン",
-      "link": "https://toyokeizai.net/articles/-/953121?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "published": "2026-08-04T20:30:00+00:00",
-      "summary": "職場や家庭でのすれ違いや誤解に悩んだことはありませんか？異文化のフィールドワーク経験を持つ松木省吾氏は､人類学を活用してコミュニケーションの質を高める方法を紹介します。相手の立場に立つ｢視点の移動｣…",
-      "watches": []
-    },
-    {
-      "theme": "投資・株",
-      "source": "東洋経済オンライン",
-      "title": "｢出る杭は打たれていい｣｢弱さは武器になる｣…自己啓発本より刺さる､成功者たちがラッパーから人生を学ぶ深い理由 | ライフ | 東洋経済オンライン",
-      "link": "https://toyokeizai.net/articles/-/952941?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "published": "2026-08-04T20:00:00+00:00",
-      "summary": "個性を貫き､リアルであることの大切さを教えてくれるヒップホップ。その生き様やリリックにこそ､人生のヒントや勇気が隠れています。なぜ成功者はラッパーから学ぶのか？",
-      "watches": []
-    },
-    {
-      "theme": "投資・株",
-      "source": "東洋経済オンライン",
-      "title": "｢伸びる子｣と｢伸び悩む子｣の決定的な違いとは何か？ プロ家庭教師が語る｢家庭環境｣の秘密 | キャリア・教育 | 東洋経済オンライン",
-      "link": "https://toyokeizai.net/articles/-/947873?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "published": "2026-08-04T19:30:00+00:00",
-      "summary": "中学受験の現場で45年を超える指導歴を持つプロ家庭教師･西村則康氏と､眼科医･経営者の窪田良氏が｢伸びる子｣と｢伸び悩む子｣の違いに迫る特別対談。伸びる子どもに共通する家庭環境､親の関わり方､そして…",
-      "watches": []
-    },
-    {
-      "theme": "投資・株",
-      "source": "東洋経済オンライン",
-      "title": "｢なんとなく過ごす夜｣が翌日の仕事のパフォーマンスを下げる訳 世界の超一流が\"平日の夜\"に必ずやっている習慣とは | ライフ | 東洋経済オンライン",
-      "link": "https://toyokeizai.net/articles/-/952165?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "published": "2026-08-04T19:00:00+00:00",
-      "summary": "｢平日の夜の過ごし方を事前に決めてから退社している｣ビジネスパーソンはわずか11％――。｢疲れているから何もしたくない｣という感覚が､脳の疲労を翌日に持ち越す原因になっているとしたら？世界の超一流が…",
-      "watches": []
-    },
-    {
-      "theme": "投資・株",
-      "source": "東洋経済オンライン",
-      "title": "\"反減税派のリーダー\"がなぜ財務省トップに据えられたのか､7日発令｢事務次官人事｣に噂される｢高市vs片山｣暗闘の舞台裏 | 政治・経済・投資 | 東洋経済オンライン",
-      "link": "https://toyokeizai.net/articles/-/953841?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "published": "2026-08-04T18:30:00+00:00",
-      "summary": "例年より大幅に遅れて発表され財務省トップ人事が､霞が関や政界に波紋を広げています。新たな事務次官に決まったのは\"反減税派のリーダー\"と目される人物。消費税減税を\"悲願\"と公言する高市首相は､なぜ今回…",
-      "watches": []
-    },
-    {
-      "theme": "投資・株",
-      "source": "東洋経済オンライン",
-      "title": "｢ロシアの支配｣から旧ソ連諸国はいかにして主権を守り抜いているか 日本も学ぶべき究極の生存戦略 | 政治・経済・投資 | 東洋経済オンライン",
-      "link": "https://toyokeizai.net/articles/-/952846?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "published": "2026-08-04T18:30:00+00:00",
-      "summary": "トランプ政権下で再燃するグリーンランド領有論。なぜ大国は北極圏に執着するのか？ 資源競争､軍事的緊張､そして旧ソ連諸国が歩んだ｢狭間国家｣の苦悩と知恵。国家が主権を守るための｢複線化｣戦略とは何か､…",
-      "watches": []
-    },
-    {
-      "theme": "投資・株",
-      "source": "東洋経済オンライン",
-      "title": "｢そんなに怒ってないのに｣子どもが傷つく理由→親の｢ひと言｣と子どもの脳の間にある大きなズレ | キャリア・教育 | 東洋経済オンライン",
-      "link": "https://toyokeizai.net/articles/-/952808?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "published": "2026-08-04T18:00:00+00:00",
-      "summary": "｢発達障害｣｢グレーゾーン｣といった言葉に不安を覚えつつ､子育ての違和感や悩みを抱える親御さんは少なくありません。親の何気ない一言が､実は子どもの脳にどう届いているのか――。そのすれ違いの正体と､親…",
+      "title": "猛暑による支出増を支援、800万突破のOliver全員にセブン‐イレブン店舗で使える無料クーポンをプレゼント",
+      "link": "https://paymentnavi.com/paymentnews/179582.html",
+      "published": "2026-08-06T14:20:25+00:00",
+      "summary": "2026年8月7日8:20（JST） 【日本】三井住友銀行、三井住友カードは、個人向け総合金融サービス「Olive」において、2026年8月3日よりOlive利用者を対象に、エントリー＆メール受信設定で全国のセブン-イレ […] The post 猛暑による支出増を支援、800万突破のOliver全員にセブン‐イレブン店舗で使える無料クーポンをプレゼント first appeared on ペイメ…",
       "watches": []
     },
     {
       "theme": "決済・フィンテック",
       "source": "ペイメントナビ",
-      "title": "「JCB法人デビットカード」取扱い開始（徳島大正銀行/香川銀行/トモニカード）",
-      "link": "https://paymentnavi.com/paymentnews/179008.html",
-      "published": "2026-08-04T17:47:41+00:00",
-      "summary": "2026年8月5日11:47（JST） 【日本】トモニホールディングスグループの徳島大正銀行（徳島県）及び香川銀行（香川県高松市）、トモニカード（徳島県）は、2026年８月４日より両行の口座保有者を対象として、JCBブラ […] The post 「JCB法人デビットカード」取扱い開始（徳島大正銀行/香川銀行/トモニカード） first appeared on ペイメントナビ .",
+      "title": "「楽天トラベル ボーナスプログラム」で予約時の即時割引に対応（楽天）",
+      "link": "https://paymentnavi.com/paymentnews/179356.html",
+      "published": "2026-08-06T14:10:00+00:00",
+      "summary": "2026年8月7日8:10（JST） 【日本】楽天グループが運営する旅行予約サービス「楽天トラベル」は、利用頻度に応じて会員レベルと特典がアップする独自のロイヤリティプログラム「楽天トラベル ボーナスプログラム」の特典と […] The post 「楽天トラベル ボーナスプログラム」で予約時の即時割引に対応（楽天） first appeared on ペイメントナビ .",
       "watches": []
     },
     {
       "theme": "決済・フィンテック",
       "source": "ペイメントナビ",
-      "title": "不正利用者の「徹底的な排除」と利用者の「徹底的な救済」の取り組み推進（メルカリ）",
-      "link": "https://paymentnavi.com/paymentnews/179018.html",
-      "published": "2026-08-04T17:41:18+00:00",
-      "summary": "2026年8月5日11:41（JST） 【日本】メルカリ（日本・東京）は、「安心・安全の取り組みに関する透明性レポート 2026年上半期版」を公開した。 同レポートでは、透明性を確保しながら各施策を推進していくことを目的 […] The post 不正利用者の「徹底的な排除」と利用者の「徹底的な救済」の取り組み推進（メルカリ） first appeared on ペイメントナビ .",
+      "title": "「その詐欺、どこで防げたか？」をテーマに専門家が解説 トビラジステムズ、Classroom Adventure、かっこの３社が企画",
+      "link": "https://paymentnavi.com/paymentnews/179516.html",
+      "published": "2026-08-06T14:00:22+00:00",
+      "summary": "2026年8月7日8:00（JST） 【日本】電話・SNSを起点とした詐欺や迷惑行為のフィルタリングサービスを提供するトビラシステムズ、メディアリテラシー教育の普及を推進するClassroom Adventure、不正検 […] The post 「その詐欺、どこで防げたか？」をテーマに専門家が解説 トビラジステムズ、Classroom Adventure、かっこの３社が企画 first appe…",
       "watches": []
     },
     {
       "theme": "決済・フィンテック",
       "source": "ペイメントナビ",
-      "title": "ペイジェントと「ASUKA 決済CV最適化サービス」提供開始（アクル）",
-      "link": "https://paymentnavi.com/paymentnews/179043.html",
-      "published": "2026-08-04T17:35:44+00:00",
-      "summary": "2026年8月5日11:35（JST） 【日本】クレジットカード決済などの不正利用対策ソリューションを提供するアクル（日本・東京）は、ペイジェントとの提携を強化し、EC加盟店へ「ASUKA 決済CV最適化サービス」の共同 […] The post ペイジェントと「ASUKA 決済CV最適化サービス」提供開始（アクル） first appeared on ペイメントナビ .",
+      "title": "「ローソン高輪ゲートウェイシティ店」でステーブルコインによるコンビニ店頭決済の実証実験（HashPort）",
+      "link": "https://paymentnavi.com/paymentnews/179526.html",
+      "published": "2026-08-06T13:50:18+00:00",
+      "summary": "2026年8月7日7:50（JST） 【日本】HashPort（日本・東京）は、2026年8月6日、「ローソン高輪ゲートウェイシティ店」において、日本初となるステーブルコインによるコンビニ店頭決済の実証実験を実施した。 […] The post 「ローソン高輪ゲートウェイシティ店」でステーブルコインによるコンビニ店頭決済の実証実験（HashPort） first appeared on ペイメント…",
+      "watches": [
+        "機械が払うWeb"
+      ]
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "ペイメントナビ",
+      "title": "ポイントをオリパガチャが回せるピースチケットへ交換可能に（セレス）",
+      "link": "https://paymentnavi.com/paymentnews/179528.html",
+      "published": "2026-08-06T13:40:04+00:00",
+      "summary": "2026年8月7日7:40（JST） 【日本】セレス（日本・東京）が運営するポイントサイト「ポイントインカム」は、貯めたポイントをオリジナルトレーディングカードパックガチャ（以下オリパガチャ）が回せるピースチケットへ交換 […] The post ポイントをオリパガチャが回せるピースチケットへ交換可能に（セレス） first appeared on ペイメントナビ .",
       "watches": []
     },
     {
       "theme": "決済・フィンテック",
       "source": "ペイメントナビ",
-      "title": "「楽天ペイ」で「オフラインコード払い」の提供を順次開始（楽天ペイメント）",
-      "link": "https://paymentnavi.com/paymentnews/179041.html",
-      "published": "2026-08-04T17:32:28+00:00",
-      "summary": "2026年8月5日11:32（JST） 【日本】楽天ペイメント（日本・東京）は、キャッシュレス決済サービス「楽天ペイ」において、2026年8月4日より対象店舗での「オフラインコード払い」の提供を順次開始した。 同機能によ […] The post 「楽天ペイ」で「オフラインコード払い」の提供を順次開始（楽天ペイメント） first appeared on ペイメントナビ .",
+      "title": "UCPの仕様を採用した独自の決済ソリューションを構築（GMO-PG）",
+      "link": "https://paymentnavi.com/paymentnews/179530.html",
+      "published": "2026-08-06T13:30:00+00:00",
+      "summary": "2026年8月7日7:30（JST） 【日本】GMOペイメントゲートウェイ（GMO-PG、日本・東京）は、オンライン総合決済サービス「PGマルチペイメントサービス」において、AIエージェントとEC事業者をつなぐオープンな […] The post UCPの仕様を採用した独自の決済ソリューションを構築（GMO-PG） first appeared on ペイメントナビ .",
+      "watches": [
+        "機械が払うWeb"
+      ]
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "総務省",
+      "title": "「令和8年熊本地震による災害についての特定非常災害及びこれに対し適用すべき措置の指定に関する政令」の公布・施行",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyokan06_02000088.html",
+      "published": "2026-08-06T11:00:00+00:00",
+      "summary": "「令和8年熊本地震による災害についての特定非常災害及びこれに対し適用すべき措置の指定に関する政令」の公布・施行",
       "watches": []
     },
     {
-      "theme": "投資・株",
-      "source": "東洋経済オンライン",
-      "title": "｢地頭がいい子｣の親がしている\"小さな習慣\"｢伸びる子｣と｢伸び悩む子｣の家庭にある\"決定的な差\"は？ | キャリア・教育 | 東洋経済オンライン",
-      "link": "https://toyokeizai.net/articles/-/951335?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-      "published": "2026-08-04T17:30:00+00:00",
-      "summary": "東大合格者を多数輩出してきた市野瀬早織氏が注目するのは､文章の｢読み方スキル｣。この力は学力向上だけでなく､社会で活躍する土台にもなります。子どもの｢地頭｣を家庭でどう伸ばせるのか──その秘訣と実践…",
+      "theme": "コンサル/政策",
+      "source": "総務省",
+      "title": "令和8年熊本地震による被災者に対する森林環境税の職権免除について（事務連絡）（令和8年8月7日）",
+      "link": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu01_000720.html",
+      "published": "2026-08-06T11:00:00+00:00",
+      "summary": "令和8年熊本地震による被災者に対する森林環境税の職権免除について（事務連絡）（令和8年8月7日）",
+      "watches": []
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "総務省",
+      "title": "令和8年熊本地震により被害を受けた土地及び家屋に係る令和9基準年度向け評価について（通知）（令和8年8月7日）",
+      "link": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu01_000719.html",
+      "published": "2026-08-06T11:00:00+00:00",
+      "summary": "令和8年熊本地震により被害を受けた土地及び家屋に係る令和9基準年度向け評価について（通知）（令和8年8月7日）",
+      "watches": []
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "総務省",
+      "title": "令和8年熊本地震による災害「特定非常災害」指定について（各種の許認可等（運転免許等）の有効期間の延長などが行われます。）",
+      "link": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000662.html",
+      "published": "2026-08-06T11:00:00+00:00",
+      "summary": "令和8年熊本地震による災害「特定非常災害」指定について（各種の許認可等（運転免許等）の有効期間の延長などが行われます。）",
+      "watches": []
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "総務省",
+      "title": "SNS等におけるなりすまし詐欺広告に関する対策強化のための7府省庁合同要請の実施",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01ryutsu02_02000486.html",
+      "published": "2026-08-06T11:00:00+00:00",
+      "summary": "SNS等におけるなりすまし詐欺広告に関する対策強化のための7府省庁合同要請の実施",
+      "watches": []
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "総務省",
+      "title": "政治資金規正法に基づく政治団体の届出事項の異動の届出",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01gyosei17_02000267.html",
+      "published": "2026-08-06T11:00:00+00:00",
+      "summary": "政治資金規正法に基づく政治団体の届出事項の異動の届出",
+      "watches": []
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "総務省",
+      "title": "令和8年度 情報通信分野の国際標準化会議への参加者募集",
+      "link": "https://www.soumu.go.jp/menu_news/s-news/01tsushin04_02000183.html",
+      "published": "2026-08-06T11:00:00+00:00",
+      "summary": "令和8年度 情報通信分野の国際標準化会議への参加者募集",
+      "watches": []
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "総務省",
+      "title": "令和8年熊本地震に関する被害状況等について（第37報）",
+      "link": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu01_000718.html",
+      "published": "2026-08-06T11:00:00+00:00",
+      "summary": "令和8年熊本地震に関する被害状況等について（第37報）",
       "watches": []
     },
     {
       "theme": "決済・フィンテック",
-      "source": "ペイメントナビ",
-      "title": "JAL SKY MUSEUM、2026年夏に5つの新コンテンツ 空飛ぶクルマの没入シアターやAI仮想試着も",
-      "link": "https://paymentnavi.com/paymentnews/179051.html",
-      "published": "2026-08-04T15:27:46+00:00",
-      "summary": "2026年8月5日9:27（JST） 【日本】日本航空（JAL、日本・東京）が運営する体感型施設「JAL SKY MUSEUM」（東京都大田区）は、2026年8月1日より順次、館内コンテンツを刷新する。大阪・関西万博で好 […] The post JAL SKY MUSEUM、2026年夏に5つの新コンテンツ 空飛ぶクルマの没入シアターやAI仮想試着も first appeared on ペイメン…",
+      "source": "金融庁",
+      "title": "その他,令和８年熊本地震関連情報に関する特設ページを更新しました。",
+      "link": "https://www.fsa.go.jp/ordinary/earthquake202607/press.html",
+      "published": "2026-08-06T09:30:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "金融庁",
+      "title": "「貸金業法施行規則の一部を改正する内閣府令」の公布について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/kashikin/20260806/20260806.html",
+      "published": "2026-08-06T09:30:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "金融庁",
+      "title": "多重債務相談に係る令和８年熊本地震への対応について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/kashikin/20260806/20260806-2.html",
+      "published": "2026-08-06T09:30:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "金融庁",
+      "title": "その他,「第20回 QUICK資産運用討論会」における岩田副大臣の講演資料を掲載しました。",
+      "link": "https://www.fsa.go.jp/common/conference/danwa/index_kouen.html#StateMinister",
+      "published": "2026-08-06T09:00:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "金融庁",
+      "title": "「犯罪による収益の移転防止に関する法律施行規則の一部を改正する命令」について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20260806-2/20260806-2.html",
+      "published": "2026-08-06T09:00:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "金融庁",
+      "title": "その他,「資産運用サービスの高度化に向けたプログレスレポート2026」について参考資料を追加公表しました。",
+      "link": "https://www.fsa.go.jp/policy/pjlamc/20260724/20260724.html",
+      "published": "2026-08-06T08:00:00+00:00",
+      "summary": "",
       "watches": []
     },
     {
       "theme": "決済・フィンテック",
       "source": "Finextra",
-      "title": "CIBC launches AI platform to take on advisors' administrative work",
-      "link": "https://www.finextra.com/newsarticle/48191/cibc-launches-ai-platform-to-take-on-advisors-administrative-work?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "published": "2026-08-04T15:01:00+00:00",
-      "summary": "Canada's CIBC has rolled out an AI-powered platform designed to carry out administrative work so that advisors can spend more time with clients.",
+      "title": "Ex-Nubank CTO raises $85m for AI-native wealth advisory platform",
+      "link": "https://www.finextra.com/newsarticle/48205/ex-nubank-cto-raises-85m-for-ai-native-wealth-advisory-platform?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "published": "2026-08-06T07:35:00+00:00",
+      "summary": "A former Nubank CTO and the founder of artificial intelligence platform Hyperplane have raised $85 million for their new AI-native wealth advisory company.",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "PaymentsDive",
+      "title": "Fiserv flags Clover revenue drop",
+      "link": "https://www.paymentsdive.com/news/fiserv-flags-clover-revenue-drop/827224/",
+      "published": "2026-08-06T06:47:54+00:00",
+      "summary": "The payments processor said a slowdown in the merchant service unit’s hardware sale is negatively impacting results.",
       "watches": []
     },
     {
       "theme": "決済・フィンテック",
       "source": "Finextra",
-      "title": "Western Union launches Stablecard",
-      "link": "https://www.finextra.com/newsarticle/48192/western-union-launches-stablecard?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "published": "2026-08-04T15:01:00+00:00",
-      "summary": "Western Union has launched a digital wallet and stablecoin-backed Visa secured credit card designed to enable users to hold, move and spend US dollar value globally.",
+      "title": "Nayax and Zaria file for bank charters",
+      "link": "https://www.finextra.com/newsarticle/48207/nayax-and-zaria-file-for-bank-charters?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "published": "2026-08-06T06:06:00+00:00",
+      "summary": "Israeli payments and loyalty platform Nayax and infrastructure provider for mark-to-market credit and structured finance Zaria Systems are the latest fintechs to file applications in the US to charter…",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "Finextra",
+      "title": "Monzo tops one million business accounts",
+      "link": "https://www.finextra.com/newsarticle/48206/monzo-tops-one-million-business-accounts?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "published": "2026-08-06T05:54:00+00:00",
+      "summary": "Monzo has become the first British digital bank to surpass one million business customers.",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "PaymentsDive",
+      "title": "Block explores how to price AI",
+      "link": "https://www.paymentsdive.com/news/block-explores-how-to-price-ai/827204/",
+      "published": "2026-08-06T05:21:10+00:00",
+      "summary": "Cash App’s parent is focused on customer adoption of its AI tools before deciding how it will monetize those offerings, CEO Jack Dorsey said.",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "Finextra",
+      "title": "KuCoin rolls out stablecoin gift cards",
+      "link": "https://www.finextra.com/newsarticle/48204/kucoin-rolls-out-stablecoin-gift-cards?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "published": "2026-08-06T01:51:00+00:00",
+      "summary": "Seychelles-based crypto currency exchange KuCoin has rolled out a stablecoin gift card that enables businesses to distribute USDT and USDC globally for customer rewards, promotional campaigns and empl…",
+      "watches": [
+        "機械が払うWeb"
+      ]
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "日本銀行",
+      "title": "金融システムレポート別冊「金融機関における生成AIの利用状況とリスク管理」",
+      "link": "http://www.boj.or.jp/research/brp/fsr/fsrb260806.htm",
+      "published": "2026-08-05T17:00:00+00:00",
+      "summary": "",
+      "watches": []
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "McKinsey Insights",
+      "title": "Are you settling for a ‘B+ life’?",
+      "link": "https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/are-you-settling-for-a-b-plus-life",
+      "published": "2026-08-05T15:00:00+00:00",
+      "summary": "Suzy Welch shares how to find a career that’s right for you.",
+      "watches": []
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "McKinsey Insights",
+      "title": "Growth favors the bold: AI as force multiplier",
+      "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/growth-favors-the-bold-ai-as-force-multiplier",
+      "published": "2026-08-05T15:00:00+00:00",
+      "summary": "Seven myths hamper growth in the new world of AI-driven growth. Overcoming them requires leaders to focus on redesigning how commercial decisions are made.",
+      "watches": []
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "McKinsey Insights",
+      "title": "How AI-enabled execution became Reckitt’s ‘tenfold game changer’",
+      "link": "https://www.mckinsey.com/industries/consumer-packaged-goods/how-we-help-clients/how-ai-enabled-execution-became-reckitts-tenfold-game-changer",
+      "published": "2026-08-05T15:00:00+00:00",
+      "summary": "RGMx helped Reckitt improve pricing, promotions, and assortment. Smart Execution helps those choices land at the point of sale by using AI and data to strengthen product availability and retailer part…",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "PaymentsDive",
+      "title": "Toast aims to drive AI into dining",
+      "link": "https://www.paymentsdive.com/news/toast-aims-to-drive-ai-into-dining/827052/",
+      "published": "2026-08-05T05:48:00+00:00",
+      "summary": "Most restaurants don’t have time to leverage AI tools, Toast executives say, anticipating profit from helping operators reap efficiencies.",
+      "watches": []
+    },
+    {
+      "theme": "決済・フィンテック",
+      "source": "PaymentsDive",
+      "title": "Visa, Mastercard join another stablecoin group",
+      "link": "https://www.paymentsdive.com/news/visa-mastercard-join-another-stablecoin-group/827078/",
+      "published": "2026-08-05T05:44:00+00:00",
+      "summary": "The card networks are keeping their options open with respect to stablecoin communities, locking arms with Circle on its latest effort.",
       "watches": [
         "機械が払うWeb"
       ]
@@ -530,6 +993,33 @@
       "link": "https://www.mckinsey.com/institute-for-economic-mobility/our-insights/in-pursuit-of-progress-americans-aspirations-for-economic-mobility",
       "published": "2026-08-04T15:00:00+00:00",
       "summary": "As the United States celebrates 250 years, Americans share their aspirations for a better life, the barriers they face, and their priorities for expanding economic opportunity in a changing nation.",
+      "watches": []
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "McKinsey Insights",
+      "title": "How do we reach universal prosperity by 2100?",
+      "link": "https://www.mckinsey.com/mgi/our-research/a-century-of-plenty/podcast/how-do-we-reach-universal-prosperity-by-2100",
+      "published": "2026-08-04T15:00:00+00:00",
+      "summary": "Can you imagine even the poorest country in the world achieving the prosperity and quality of life of today’s Switzerland—by 2100?",
+      "watches": []
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "McKinsey Insights",
+      "title": "An architect of modern media, a literary champion, and a retail revolutionary",
+      "link": "https://www.mckinsey.com/featured-insights/mckinsey-on-lives-and-legacies/2026-volume-4",
+      "published": "2026-08-04T15:00:00+00:00",
+      "summary": "Our latest obituaries also include the first American to scale Mount Everest, a frugal Fed chair, and a fashion cofounder tailor-made for her visionary role.",
+      "watches": []
+    },
+    {
+      "theme": "コンサル/政策",
+      "source": "McKinsey Insights",
+      "title": "How AI is redefining category management in distribution",
+      "link": "https://www.mckinsey.com/industries/industrials/our-insights/how-ai-is-redefining-category-management-in-distribution",
+      "published": "2026-08-04T15:00:00+00:00",
+      "summary": "New AI-enabled tools have the potential to reshape how distributors price, source, negotiate, and manage assortments, with immediate financial and strategic impact.",
       "watches": []
     },
     {
@@ -552,197 +1042,6 @@
     },
     {
       "theme": "決済・フィンテック",
-      "source": "ペイメントナビ",
-      "title": "（2）PayPal のデジタル通貨決済ソリューション“Pay with Crypto” ステーブルコイン（Stablecoin）とCBDC（Central Bank Digital Currency） 第2部",
-      "link": "https://paymentnavi.com/paymentnews/175957.html",
-      "published": "2026-08-04T14:00:29+00:00",
-      "summary": "2026年8月5日8:00（JST） 和田 文明 プロフィール キャッシュレス、電子マネー関連のジャーナリスト/ライター、主に欧米、アジアのセキュリティを含むキャッシュレス情報、カスタマーロイヤルティプログラム情報を取材 […] The post （2）PayPal のデジタル通貨決済ソリューション“Pay with Crypto” ステーブルコイン（Stablecoin）とCBDC（Centra…",
-      "watches": [
-        "機械が払うWeb"
-      ]
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "ペイメントナビ",
-      "title": "越後製菓創業80周年記念キャンペーンで「QUOカードPay」採用（クオカード）",
-      "link": "https://paymentnavi.com/paymentnews/178524.html",
-      "published": "2026-08-04T13:50:14+00:00",
-      "summary": "2026年8月4日7:50（JST） 【日本】クオカード（日本・東京）が展開するスマートフォンで使えるデジタルギフト「QUOカードPay（クオ・カード ペイ）」は、越後製菓が創業80周年を記念して8月1日より開催している […] The post 越後製菓創業80周年記念キャンペーンで「QUOカードPay」採用（クオカード） first appeared on ペイメントナビ .",
-      "watches": []
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "総務省",
-      "title": "統計法等に関する研究会（第6回）",
-      "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/tokeihoto/02toukatsu01_04000541.html",
-      "published": "2026-08-04T11:00:00+00:00",
-      "summary": "統計法等に関する研究会（第6回）",
-      "watches": []
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "総務省",
-      "title": "令和8年熊本地震に係る手話リンク一覧のポータルページを公開しました",
-      "link": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000664.html",
-      "published": "2026-08-04T11:00:00+00:00",
-      "summary": "令和8年熊本地震に係る手話リンク一覧のポータルページを公開しました",
-      "watches": []
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "総務省",
-      "title": "自治税務局企画課総務室 非常勤職員採用情報",
-      "link": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02zeimu01_04000027_00002.html",
-      "published": "2026-08-04T11:00:00+00:00",
-      "summary": "自治税務局企画課総務室 非常勤職員採用情報",
-      "watches": []
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "総務省",
-      "title": "令和8年熊本地震に関する被害状況等について（第33報）",
-      "link": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu01_000714.html",
-      "published": "2026-08-04T11:00:00+00:00",
-      "summary": "令和8年熊本地震に関する被害状況等について（第33報）",
-      "watches": []
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "総務省",
-      "title": "大臣官房政策評価広報課広報室 任期付職員採用情報",
-      "link": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02koho03_03005847.html",
-      "published": "2026-08-04T11:00:00+00:00",
-      "summary": "大臣官房政策評価広報課広報室 任期付職員採用情報",
-      "watches": []
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "総務省",
-      "title": "災害相談用フリーダイヤルでのご相談について",
-      "link": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000663.html",
-      "published": "2026-08-04T11:00:00+00:00",
-      "summary": "災害相談用フリーダイヤルでのご相談について",
-      "watches": []
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "総務省",
-      "title": "令和8年熊本地震で被災された方のための ｢ 災害専用フリーダイヤル 」開設",
-      "link": "https://www.soumu.go.jp/menu_news/s-news/hyouka_260805000191623.html",
-      "published": "2026-08-04T11:00:00+00:00",
-      "summary": "令和8年熊本地震で被災された方のための ｢ 災害専用フリーダイヤル 」開設",
-      "watches": []
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "総務省",
-      "title": "情報通信審議会 情報通信技術分科会 電波利用環境委員会（第68回）開催案内",
-      "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban16_04000955.html",
-      "published": "2026-08-04T11:00:00+00:00",
-      "summary": "情報通信審議会 情報通信技術分科会 電波利用環境委員会（第68回）開催案内",
-      "watches": []
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "総務省",
-      "title": "ウェブアクセシビリティ評価ツール：miCheckerの脆弱性情報について",
-      "link": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000660.html",
-      "published": "2026-08-04T11:00:00+00:00",
-      "summary": "ウェブアクセシビリティ評価ツール：miCheckerの脆弱性情報について",
-      "watches": []
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "総務省",
-      "title": "令和8年熊本地震に関する被害状況等について（第32報）",
-      "link": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu01_000713.html",
-      "published": "2026-08-04T11:00:00+00:00",
-      "summary": "令和8年熊本地震に関する被害状況等について（第32報）",
-      "watches": []
-    },
-    {
-      "theme": "デジタルアイデンティティ/VC",
-      "source": "Biometric Update",
-      "title": "Governments converge on age assurance but diverge on how to implement it",
-      "link": "https://www.biometricupdate.com/202608/governments-converge-on-age-assurance-but-diverge-on-how-to-implement-it",
-      "published": "2026-08-04T10:03:20+00:00",
-      "summary": "Governments around the world are increasingly aligned on the view that minors need stronger protections against online harms, in the form of age assurance. The specific models of age assurance they ar…",
-      "watches": []
-    },
-    {
-      "theme": "デジタルアイデンティティ/VC",
-      "source": "Biometric Update",
-      "title": "Germany’s EUDI Wallet push highlights Europe’s implementation gap",
-      "link": "https://www.biometricupdate.com/202608/germanys-eudi-wallet-push-highlights-europes-implementation-gap",
-      "published": "2026-08-04T10:01:08+00:00",
-      "summary": "Pop psychology promotes the art of manifesting – the would-be ability to will one’s desires into reality by visualizing them. There is a touch of the practice in how Germany is approaching the launch…",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "Finextra",
-      "title": "FNZ offloads German bank to focus on wealthtech business",
-      "link": "https://www.finextra.com/newsarticle/48193/fnz-offloads-german-bank-to-focus-on-wealthtech-business?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "published": "2026-08-04T09:09:00+00:00",
-      "summary": "Wealth management platform FNZ has agreed to sell its German FNZ Bank business to Advent and a consortium including HarbourVest Partners. Financial terms were not disclosed.",
-      "watches": []
-    },
-    {
-      "theme": "デジタルアイデンティティ/VC",
-      "source": "Biometric Update",
-      "title": "Peru introduces biometric foreign resident ID linked to police systems",
-      "link": "https://www.biometricupdate.com/202608/peru-introduces-biometric-foreign-resident-id-linked-to-police-systems",
-      "published": "2026-08-04T08:51:22+00:00",
-      "summary": "Foreign residents who hold a Peruvian ID are getting a biometric upgrade. The South American country has begun issuing a new electronic Carné de Extranjería, an ID card for foreign residents. The new…",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "金融庁",
-      "title": "スチュワードシップ・コードの受入れを表明した機関投資家のリスト（令和８年（2026年）６月30日時点）について公表しました。",
-      "link": "https://www.fsa.go.jp/singi/stewardship/list/20171225.html",
-      "published": "2026-08-04T08:00:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "金融庁",
-      "title": "「決済に関する規制の見直し」に係る規制の政策評価（RIA）について公表しました。",
-      "link": "https://www.fsa.go.jp/seisaku/r8ria.html",
-      "published": "2026-08-04T08:00:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "デジタルアイデンティティ/VC",
-      "source": "Biometric Update",
-      "title": "New Zealand sets thresholds for liveness detection in rules defining trusted assurance",
-      "link": "https://www.biometricupdate.com/202608/new-zealand-sets-thresholds-for-liveness-detection-in-rules-defining-trusted-assurance",
-      "published": "2026-08-04T07:39:10+00:00",
-      "summary": "New Zealand recently enacted the Digital Identity Services Trust Framework Amendment Rules 2026, which amend the Digital Identity Services Trust Framework Rules 2024 by formally defining levels of ass…",
-      "watches": []
-    },
-    {
-      "theme": "デジタルアイデンティティ/VC",
-      "source": "Biometric Update",
-      "title": "Vietnam’s digital ID push accelerates across airports, immigration and government",
-      "link": "https://www.biometricupdate.com/202608/vietnams-digital-id-push-accelerates-across-airports-immigration-and-government",
-      "published": "2026-08-04T07:14:25+00:00",
-      "summary": "Vietnam is accelerating its national digital identity programme through new legislation, expanded e-ID access for foreign residents and wider deployment of biometric passenger processing. First nation…",
-      "watches": []
-    },
-    {
-      "theme": "デジタルアイデンティティ/VC",
-      "source": "Biometric Update",
-      "title": "Everyday applications for French digital ID expand to bag checks, flight boarding",
-      "link": "https://www.biometricupdate.com/202608/everyday-applications-for-french-digital-id-expand-to-bag-checks-flight-boarding",
-      "published": "2026-08-04T06:59:07+00:00",
-      "summary": "EU Digital Identity (EUDI) Wallets are gradually becoming more useful. France’s national digital ID can now be used as legal proof of identity for checks carried out by airlines, including bag checks…",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
       "source": "PaymentsDive",
       "title": "FIS seeks to sell parts of capital markets unit",
       "link": "https://www.paymentsdive.com/news/fis-seeks-to-sell-parts-of-capital-markets-unit/826952/",
@@ -752,74 +1051,11 @@
     },
     {
       "theme": "決済・フィンテック",
-      "source": "Finextra",
-      "title": "Triodos Bank and Ethex collaboration to boost UK's direct impact investment",
-      "link": "https://www.finextra.com/newsarticle/48190/triodos-bank-and-ethex-collaboration-to-boost-uks-direct-impact-investment?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "published": "2026-08-04T05:36:00+00:00",
-      "summary": "Triodos Bank will host all future UK crowdfunding investments on ethically-focused investment platform Ethex.",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
       "source": "PaymentsDive",
       "title": "Trump backs card bill, again",
       "link": "https://www.paymentsdive.com/news/trump-backs-card-bill-again/826938/",
       "published": "2026-08-04T05:29:49+00:00",
       "summary": "The president called card interchange fees a “ripoff” in a social media post backing the Republican co-sponsor of a bill aimed at reducing them.",
-      "watches": []
-    },
-    {
-      "theme": "デジタルアイデンティティ/VC",
-      "source": "Biometric Update",
-      "title": "Europe’s digital sovereignty push meets US security law in Dutch Kyndryl decision",
-      "link": "https://www.biometricupdate.com/202608/europes-digital-sovereignty-push-meets-us-security-law-in-dutch-kyndryl-decision",
-      "published": "2026-08-04T05:13:32+00:00",
-      "summary": "The Netherlands’ decision to block Kyndryl’s acquisition of cloud provider Solvinity is becoming a test case for Europe’s expanding definition of national security. Solvinity manages infrastructure su…",
-      "watches": []
-    },
-    {
-      "theme": "デジタルアイデンティティ/VC",
-      "source": "Biometric Update",
-      "title": "US senators propose operating system-based age assurance framework",
-      "link": "https://www.biometricupdate.com/202608/us-senators-propose-operating-system-based-age-assurance-framework",
-      "published": "2026-08-04T05:09:43+00:00",
-      "summary": "A bipartisan group of U.S. senators introduced legislation that would require most computer and mobile device users to register their age with an operating system provider, creating a nationwide signa…",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "デジタル庁",
-      "title": "令和8年熊本地震罹災証明書（り災証明書）のオンライン申請について（2026年8月4日更新）",
-      "link": "https://www.digital.go.jp/news/f83a8d24-4c79-4c47-b768-6a2435c3d350",
-      "published": "2026-08-04T00:51:42+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "Finextra",
-      "title": "Accenture acquires IBM's stake in technology JV with UniCredit",
-      "link": "https://www.finextra.com/newsarticle/48189/accenture-acquires-ibms-stake-in-technology-jv-with-unicredit?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "published": "2026-08-04T00:29:00+00:00",
-      "summary": "Accenture is to acquire IBM's majority stake in a joint venture that currently manages a significant portion of UniCredit’s technology infrastructure.",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "Finextra",
-      "title": "Pan-African payments fintech Moment raises $22 million",
-      "link": "https://www.finextra.com/newsarticle/48188/pan-african-payments-fintech-moment-raises-22-million?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "published": "2026-08-04T00:05:00+00:00",
-      "summary": "Moment, a pan-African fintech, has closed on a $22 million Series A funding round, led by AlphaCode Venture Partners, with continued investment from General Catalyst, MultiChoice, and fresh investment…",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "ペイメントナビ",
-      "title": "「令和8年熊本地震」Pontaポイントでの寄付の受付開始（LM）",
-      "link": "https://paymentnavi.com/paymentnews/179021.html",
-      "published": "2026-08-03T23:34:57+00:00",
-      "summary": "2026年8月4日17:35（JST） 【日本】ロイヤリティマーケティング（LM、日本・東京）は、「令和8年熊本地震」により被災した人々の支援のため、「Pontaポイント」での寄付の受け付けを2026年8月3日～9月30 […] The post 「令和8年熊本地震」Pontaポイントでの寄付の受付開始（LM） first appeared on ペイメントナビ .",
       "watches": []
     },
     {
@@ -841,78 +1077,6 @@
       "watches": []
     },
     {
-      "theme": "決済・フィンテック",
-      "source": "日本銀行",
-      "title": "（日銀レビュー）日本銀行による国債買入れ減額の国債市場への影響",
-      "link": "http://www.boj.or.jp/research/wps_rev/rev_2026/rev26j11.htm",
-      "published": "2026-08-03T21:30:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "デジタル庁",
-      "title": "令和8年8月4日付デジタル庁幹部一覧を掲載しました",
-      "link": "https://www.digital.go.jp/about/member",
-      "published": "2026-08-03T21:00:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "デジタル庁",
-      "title": "広報資料：公金受取口座登録制度の周知用リーフレット・ポスターを掲載しました",
-      "link": "https://www.digital.go.jp/policies/mynumber_resources",
-      "published": "2026-08-03T21:00:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "デジタル庁",
-      "title": "マイナンバーカードの普及と利活用に関するダッシュボードの正誤情報を掲載しました",
-      "link": "https://www.digital.go.jp/resources/govdashboard/mynumber_card_penetration_usage/errata",
-      "published": "2026-08-03T21:00:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "デジタル庁",
-      "title": "令和8年熊本地震に関する対応状況について（8月4日）",
-      "link": "https://www.digital.go.jp/news/7a65d3a0-b31e-49f1-a0e4-e59d13b39527",
-      "published": "2026-08-03T17:24:31+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "日本銀行",
-      "title": "（論文）金融研究所DPS：銀行企業間の地理的距離と貸出金利の再検討：構造推定アプローチ",
-      "link": "http://www.boj.or.jp/research/imes/dps/dps260804b.htm",
-      "published": "2026-08-03T17:00:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "日本銀行",
-      "title": "（論文）金融研究所DPS：光量子コンピューティングの現状と展望",
-      "link": "http://www.boj.or.jp/research/imes/dps/dps260804a.htm",
-      "published": "2026-08-03T17:00:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "日本銀行",
-      "title": "営業毎旬報告（7月31日現在）",
-      "link": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac260731.htm",
-      "published": "2026-08-03T16:00:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
       "theme": "コンサル/政策",
       "source": "McKinsey Insights",
       "title": "Escaping the pilot trap: Building HR for the agentic era",
@@ -924,33 +1088,6 @@
       ]
     },
     {
-      "theme": "コンサル/政策",
-      "source": "McKinsey Insights",
-      "title": "Adapting for America’s next chapter: An interview with CQ Brown",
-      "link": "https://www.mckinsey.com/industries/public-sector/our-insights/adapting-for-americas-next-chapter-an-interview-with-cq-brown",
-      "published": "2026-08-03T15:00:00+00:00",
-      "summary": "The former chairman of the Joint Chiefs of Staff describes the value of challenging the status quo, strengthening institutions, and inspiring the next generation of leaders.",
-      "watches": []
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "McKinsey Insights",
-      "title": "Author Talks: One size does not fit all",
-      "link": "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-one-size-does-not-fit-all",
-      "published": "2026-08-03T15:00:00+00:00",
-      "summary": "From sneakers to crash test dummies, many everyday designs were developed based on the male body. Nike’s former global creative director explains why better design starts with broader perspectives.",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "日本銀行",
-      "title": "マネタリーベース（7月）",
-      "link": "http://www.boj.or.jp/statistics/boj/other/mb/mb.htm",
-      "published": "2026-08-03T14:50:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
       "theme": "決済・フィンテック",
       "source": "PaymentsDive",
       "title": "Western Union faces profit drop",
@@ -958,145 +1095,6 @@
       "published": "2026-08-03T06:10:00+00:00",
       "summary": "The cross-border payments company’s business has been hurt by U.S. immigration policies, forcing it to embark on a cost-cutting plan.",
       "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "PaymentsDive",
-      "title": "Visa loses bid to dismiss porn lawsuit",
-      "link": "https://www.paymentsdive.com/news/visa-loses-bid-to-dismiss-porn-lawsuit/826777/",
-      "published": "2026-08-03T04:41:50+00:00",
-      "summary": "The card network must defend itself against a 2021 lawsuit related to sexual videos of underage minors that were posted on pornography sites.",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "PaymentsDive",
-      "title": "Visa to buy BioCatch for $2.4B",
-      "link": "https://www.paymentsdive.com/news/visa-to-buy-biocatch-for-24b/826816/",
-      "published": "2026-08-03T04:15:00+00:00",
-      "summary": "The card network giant plans to scoop up the Israeli firm to strengthen its defenses in a fight against fraud fueled by artificial intelligence.",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "PaymentsDive",
-      "title": "From POS provider to fintech platform: Epos Now’s embedded finance journey",
-      "link": "https://www.paymentsdive.com/spons/from-pos-provider-to-fintech-platform-epos-nows-embedded-finance-journey/826308/",
-      "published": "2026-08-03T00:00:00+00:00",
-      "summary": "See how Epos Now built a full fintech platform with Adyen to power 80k+ locations.",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "日本銀行",
-      "title": "金融市場調節取引の2026年度対象先公募等について",
-      "link": "http://www.boj.or.jp/mopo/measures/select/s_release/srel260803a.htm",
-      "published": "2026-08-02T22:00:00+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "デジタル庁",
-      "title": "公共調達の適正化に係る情報について令和8年6月分を更新しました",
-      "link": "https://www.digital.go.jp/procurement/proper-public-procurement",
-      "published": "2026-08-02T21:19:24+00:00",
-      "summary": "",
-      "watches": []
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "McKinsey Insights",
-      "title": "The McKinsey Crossword: GEoPolitics | No. 267",
-      "link": "https://www.mckinsey.com/featured-insights/the-mckinsey-crossword/august-2026",
-      "published": "2026-08-02T15:00:00+00:00",
-      "summary": "Sharpen your problem-solving skills with the McKinsey Quarterly crossword. Each puzzle is created with the McKinsey audience in mind and is built around a subtle (and sometimes not-so-subtle) business…",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "PaymentsDive",
-      "title": "Apple’s installment payments target affordability",
-      "link": "https://www.paymentsdive.com/news/apples-installment-payments-target-affordability/826721/",
-      "published": "2026-07-31T06:31:15+00:00",
-      "summary": "Amid price increases, the iPhone maker’s CEO says a new lease program run by BNPL player Klarna is designed to boost consumers’ ability to buy.",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "PaymentsDive",
-      "title": "Why fintechs may skirt the US",
-      "link": "https://www.paymentsdive.com/news/why-fintechs-may-skirt-the-us/826668/",
-      "published": "2026-07-31T05:16:00+00:00",
-      "summary": "“There are clear signs that leading payments players and fintechs may be pulling out of the U.S. to prioritize other, more ‘open banking-friendly’ regions,” writes one financial software executive.",
-      "watches": []
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "McKinsey Insights",
-      "title": "Is the AI productivity story at a turning point?",
-      "link": "https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/is-the-ai-productivity-story-at-a-turning-point",
-      "published": "2026-07-30T15:00:00+00:00",
-      "summary": "Stanford economist Erik Brynjolfsson reveals where we stand on the J-curve, how leaders can accelerate progress and create new value, and what gives him hope—and keeps him up at night.",
-      "watches": []
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "McKinsey Insights",
-      "title": "From drift to dynamism: Reinventing Japan to compete in a new era",
-      "link": "https://www.mckinsey.com/featured-insights/future-of-asia/from-drift-to-dynamism-reinventing-japan-to-compete-in-a-new-era",
-      "published": "2026-07-30T15:00:00+00:00",
-      "summary": "Bold actions to spur corporate dynamism can unlock transformational opportunities for Japan in a new era and reset its growth trajectory.",
-      "watches": []
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "McKinsey Insights",
-      "title": "Powering AI: How real is the risk of overbuilding?",
-      "link": "https://www.mckinsey.com/industries/electric-power-and-natural-gas/our-insights/powering-ai-how-real-is-the-risk-of-overbuilding",
-      "published": "2026-07-30T15:00:00+00:00",
-      "summary": "The power infrastructure being built for data centers in the United States is unlikely to become stranded—even if compute demand falls short of current projections.",
-      "watches": []
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "McKinsey Insights",
-      "title": "Global Economics Intelligence executive summary, June 2026",
-      "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/global-economics-intelligence",
-      "published": "2026-07-30T15:00:00+00:00",
-      "summary": "Geopolitical uncertainty continues to drive energy price volatility, affecting growth, inflation, and sentiment. ECB raises rates by 25 basis points, while Brazil and Russia focus on stimulus with 25-…",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "PaymentsDive",
-      "title": "Capital One provides Discover community investment update",
-      "link": "https://www.paymentsdive.com/news/capital-one-provides-discover-community-investment-update/826588/",
-      "published": "2026-07-30T05:55:00+00:00",
-      "summary": "The bank issued a report last month on progress related to the $265 billion it had committed to invest as part of its bid to buy Discover Financial Services. Charitable organizations working with it o…",
-      "watches": []
-    },
-    {
-      "theme": "決済・フィンテック",
-      "source": "PaymentsDive",
-      "title": "Stablecoins complement dollar: Fed",
-      "link": "https://www.paymentsdive.com/news/stablecoins-complement-dollar-fed/826571/",
-      "published": "2026-07-30T05:13:00+00:00",
-      "summary": "The greenback will retain its dominance as stablecoins increasingly shape cross-border payments, speakers at a Fed conference predicted.",
-      "watches": [
-        "機械が払うWeb"
-      ]
-    },
-    {
-      "theme": "コンサル/政策",
-      "source": "McKinsey Insights",
-      "title": "How utilities can rewire customer operations with agentic AI",
-      "link": "https://www.mckinsey.com/industries/electric-power-and-natural-gas/our-insights/how-utilities-can-rewire-customer-operations-with-agentic-ai",
-      "published": "2026-07-29T15:00:00+00:00",
-      "summary": "Faced with declining customer satisfaction, North American utilities are turning to agentic AI to transform the customer experience for the better while reducing costs.",
-      "watches": [
-        "機械が払うWeb"
-      ]
     }
   ]
 }
