@@ -2,9 +2,11 @@ name: Update news
 
 # 月・水・金の朝7時(JST)に実行。cronはUTC基準なので、JST 07:00 = 前日UTC 22:00。
 # 月7時JST=日22時UTC / 水7時JST=火22時UTC / 金7時JST=木22時UTC → UTC曜日 0,2,4
+# 2026-12-12: 更新はMacの予約タスク(daily-news-update)で行うため、定期実行は停止中。
+# 再開するときは GitHub の Secret に ANTHROPIC_API_KEY を登録し、下の schedule のコメントを外す。
 on:
-  schedule:
-    - cron: "0 22 * * 0,2,4"
+  # schedule:
+  #   - cron: "0 22 * * 0,2,4"
   workflow_dispatch: {}   # 手動実行ボタン用
 
 permissions:
