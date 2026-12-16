@@ -5,36 +5,36 @@
     "thesis": "botが弾かれる根本は「機械が小額を払う手段が無い」こと。ステーブルコインはM2Mマイクロ決済に唯一フィットする通貨で「弾く」を「払えば通す」に変える鍵。ただし支払い(ステーブルコイン)＋身元(デジタルID/VC)の両輪で成立し、政府系の非経済的な遮断は対象外。決済×Agentic Commerce×デジタルIDが交わる横断軸として定点観測する。",
     "items": [
       {
-        "source": "ペイメントナビ",
-        "date": "2026-12-10",
-        "theme": "決済・フィンテック",
-        "title": "アプラスポイントからステーブルコインJPYSCに交換開始（アプラス/SBI VCトレード）",
-        "link": "https://paymentnavi.com/paymentnews/187908.html",
-        "summary": "カードのポイントが円建てステーブルコインに換わる導線が誕生。国内で円ステーブルコインを生活者に配る入口が増えた。"
-      },
-      {
-        "source": "PaymentsDive",
-        "date": "2026-12-08",
-        "theme": "Agentic Commerce",
-        "title": "AIエージェントによる決済をどう信頼するか",
-        "link": "https://www.paymentsdive.com/news/how-to-trust-ai-agent-payments/876660/",
-        "summary": "加盟店・発行会社・消費者がカードを使うAIエージェントへの対応を模索。誰が払い、誰が責任を負うかの設計が論点に。"
-      },
-      {
         "source": "Biometric Update",
-        "date": "2026-12-11",
+        "date": "2026-12-15",
         "theme": "デジタルアイデンティティ/VC",
-        "title": "金融サービスには「動的な本人確認と認可」が必要、継続的な信頼への転換",
-        "link": "https://www.biometricupdate.com/202612/financial-services-need-dynamic-identity-authorization-for-continuous-trust-shift",
-        "summary": "口座開設時だけでなく利用中も「誰が何をしてよいか」を検証し続ける流れ。エージェント決済の身元側の前提になる。"
+        "title": "AIエージェントの身元と認可、2027年デジタルコマースの最優先課題に",
+        "link": "https://www.biometricupdate.com/202612/ai-agent-identity-and-authorization-emerge-as-priorities-for-digital-commerce-in-2027",
+        "summary": "エージェントに買い物を任せる流れが広がる中、「誰の代理で何を許されたか」の証明が商取引の前提条件として浮上。"
+      },
+      {
+        "source": "PYMNTS",
+        "date": "2026-12-16",
+        "theme": "Agentic Commerce",
+        "title": "Adobe、顧客の代理で買い物するAIエージェントにブランドが対応できる新ツール",
+        "link": "https://www.pymnts.com/news/artificial-intelligence/2026/adobe-equips-brands-to-win-personal-ai-agent-shoppers/",
+        "summary": "「人ではなくエージェントが来店する」前提でのマーケティング基盤が登場。機械相手の商流が実装段階へ。"
+      },
+      {
+        "source": "ペイメントナビ",
+        "date": "2026-12-15",
+        "theme": "決済・フィンテック",
+        "title": "フライト決済センターがVisaのブランドトークンに対応（フライトソリューションズ）",
+        "link": "https://paymentnavi.com/paymentnews/188167.html",
+        "summary": "国内決済基盤でもカード番号をトークンに置き換える対応が進展。エージェント決済の安全な受け皿になる仕組み。"
       },
       {
         "source": "McKinsey Insights",
-        "date": "2026-12-09",
+        "date": "2026-12-14",
         "theme": "コンサル/政策",
-        "title": "マーケティングの未来：AIで企業成長を引き出す",
-        "link": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
-        "summary": "CMOはエージェント型AIを成長エンジンにできると提言。買い手側もエージェント化すれば、売り手の接点設計が変わる。"
+        "title": "顧客対応の現状2027：エージェント活用の価値創出で先行企業が抜け出す",
+        "link": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
+        "summary": "第6回調査で、AIエージェントを収益改善と業務変革に結びつけた企業との格差が拡大。機械対機械の窓口化の前段。"
       }
     ]
   },
@@ -43,253 +43,267 @@
       "theme": "決済・フィンテック",
       "rating": 3,
       "source": "ペイメントナビ",
-      "date": "2026-12-10",
-      "title": "アプラスポイントからステーブルコインJPYSCに交換開始（アプラス/SBI VCトレード）",
-      "link": "https://paymentnavi.com/paymentnews/187908.html",
-      "summary": "カード会社のポイントが円建てステーブルコインに直結。国内ステーブルコインの「配布チャネル」が具体化した事例。"
+      "date": "2026-12-16",
+      "title": "Suica・PASMOで「新しい改札システム」導入、運賃計算をサーバー側へ（関東ICカード相互利用協議会）",
+      "link": "https://paymentnavi.com/paymentnews/188192.html",
+      "summary": "相互利用20周年を機に、カード内処理からセンターサーバー処理へ移行。交通決済の拡張性を大きく変える基盤刷新。"
     },
     {
-      "theme": "決済・フィンテック",
+      "theme": "Agentic Commerce",
       "rating": 3,
-      "source": "PaymentsDive",
-      "date": "2026-12-11",
-      "title": "Affirm、FDICから銀行設立の承認を獲得",
-      "link": "https://www.paymentsdive.com/news/affirm-wins-fdic-bank-approval/877096/",
-      "summary": "BNPL大手が預金保険を取得し来夏に銀行を開業へ。フィンテックが銀行免許を取りに行く流れが一段進んだ。"
+      "source": "PYMNTS",
+      "date": "2026-12-16",
+      "title": "Adobe、顧客の代理で買い物するAIエージェントにブランドが対応できる新ツール",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/adobe-equips-brands-to-win-personal-ai-agent-shoppers/",
+      "summary": "大手マーケティング基盤が「エージェント客」対応を製品化。購買の主体が人から機械へ移る流れを裏付ける動き。"
     },
     {
       "theme": "デジタルアイデンティティ/VC",
       "rating": 3,
       "source": "Biometric Update",
-      "date": "2026-12-11",
-      "title": "チェコのデジタルIDアプリ「eDoklady」、サイバー攻撃で12日間に2度目の停止",
-      "link": "https://www.biometricupdate.com/202612/czech-edoklady-goes-offline-again-after-cyberattack-prompts-network-shutdown",
-      "summary": "国のデジタルIDと市民ポータルが攻撃で再びダウン。デジタルIDを社会基盤にする際の可用性リスクが露呈した。"
+      "date": "2026-12-15",
+      "title": "Ingenico、仏でEUDIウォレットによる店頭年齢確認、伊で手のひら静脈決済を実証",
+      "link": "https://www.biometricupdate.com/202612/ingenico-pilots-eudi-wallet-age-verification-in-france-palm-vein-payments-in-italy",
+      "summary": "決済端末大手がEUデジタルIDウォレットを店頭に持ち込む実証。決済とIDが端末上で合流する具体例。"
     },
     {
-      "theme": "Agentic Commerce",
+      "theme": "デジタルアイデンティティ/VC",
       "rating": 2,
-      "source": "PYMNTS",
-      "date": "2026-12-11",
-      "title": "Meta、WhatsAppから100億ドル規模のAIエージェント「Instinct」を撤去",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/",
-      "summary": "フライト変更や予約を代行するエージェントが12/14で終了。メッセージ内コマースの勝ち筋がまだ定まらない証左。"
+      "source": "金融庁",
+      "date": "2026-12-15",
+      "title": "令和8年犯収法改正に係る規則（案）のパブリックコメントを開始",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20261215/20261215.html",
+      "summary": "本人確認（KYC）の実務ルールを定める規則案が公表。オンライン本人確認や事業者の対応コストに直結する。"
     },
     {
-      "theme": "Agentic Commerce",
+      "theme": "決済・フィンテック",
       "rating": 2,
       "source": "PaymentsDive",
-      "date": "2026-12-08",
-      "title": "AIエージェントによる決済をどう信頼するか",
-      "link": "https://www.paymentsdive.com/news/how-to-trust-ai-agent-payments/876660/",
-      "summary": "カードを持つAIエージェントにどう対応するか、加盟店・発行会社・消費者が手探り。不正・紛争時の責任分担が焦点。"
+      "date": "2026-12-15",
+      "title": "Nacha、ACH不正への対策に乗り出す",
+      "link": "https://www.paymentsdive.com/news/nacha-seeks-to-battle-ach-fraud/885960/",
+      "summary": "口座振替網で本人による不正（ファーストパーティ詐欺）が増加。A2A決済普及の前に不正対策が課題に。"
     },
     {
       "theme": "コンサル/政策",
       "rating": 2,
       "source": "McKinsey Insights",
-      "date": "2026-12-09",
-      "title": "AIがもたらす事業価値と破壊",
-      "link": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
-      "summary": "2035年までに最大12兆ドルの価値が動くとMGIが試算。価値は増えるが「誰が持つか」が入れ替わる点を強調。"
+      "date": "2026-12-16",
+      "title": "AIエージェントにはマスターデータ管理が必要で、MDMにもエージェントが必要",
+      "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
+      "summary": "エージェントは整ったデータなしに動けず、同時にデータ整備の担い手にもなる。エージェント導入の土台論。"
     }
   ],
   "sections": {
     "決済・フィンテック": [
       {
-        "source": "PaymentsDive",
-        "date": "2026-12-11",
-        "title": "Affirm、FDICから銀行設立の承認を獲得",
-        "link": "https://www.paymentsdive.com/news/affirm-wins-fdic-bank-approval/877096/",
-        "summary": "BNPL大手が預金保険を取得し、来夏の銀行開業を目指す。資金調達コストと商品幅の両面で優位に立つ狙い。"
+        "source": "ペイメントナビ",
+        "date": "2026-12-16",
+        "title": "Suica・PASMOで「新しい改札システム」導入、運賃計算をサーバー側へ（関東ICカード相互利用協議会）",
+        "link": "https://paymentnavi.com/paymentnews/188192.html",
+        "summary": "カード内処理からサーバー処理へ移行し、次世代交通サービスの共通基盤に。機能追加の自由度が高まる。"
       },
       {
         "source": "ペイメントナビ",
-        "date": "2026-12-10",
-        "title": "アプラスポイントからステーブルコインJPYSCに交換開始（アプラス/SBI VCトレード）",
-        "link": "https://paymentnavi.com/paymentnews/187908.html",
-        "summary": "SBIグループ内でカードポイントと円ステーブルコインを接続。ポイント経済圏とステーブルコインの合流が始まった。"
-      },
-      {
-        "source": "PaymentsDive",
-        "date": "2026-12-08",
-        "title": "Fiserv、Walmartの即時決済（口座振替型）を開始",
-        "link": "https://www.paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692/",
-        "summary": "Walmartのオンラインとアプリでリアルタイムのpay-by-bankが始動。米国でカード以外の決済手段が大手小売に載った。"
-      },
-      {
-        "source": "PaymentsDive",
-        "date": "2026-12-11",
-        "title": "Western Union、Intermex買収の撤回を裁判所が認めず",
-        "link": "https://www.paymentsdive.com/news/western-union-cant-halt-intermex-deal-court-says/877100/",
-        "summary": "デラウェア州衡平法裁判所が買収契約の解除を禁止。国際送金大手の再編は裁判所主導で進むことに。"
-      },
-      {
-        "source": "PaymentsDive",
-        "date": "2026-12-09",
-        "title": "Visa CEO、カード金利上限案を「ひどい政策」と批判",
-        "link": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/",
-        "summary": "米国で議論されるクレジットカード金利の上限規制にVisaが反発。Amexも10%案は論外と表明し業界の抵抗が鮮明に。"
-      },
-      {
-        "source": "PaymentsDive",
-        "date": "2026-12-09",
-        "title": "加盟店団体、イリノイ州のインターチェンジ手数料法を支持",
-        "link": "https://www.paymentsdive.com/news/merchants-back-illinois-card-law/876805/",
-        "summary": "ダービン上院議員と小売団体が控訴裁に州法の維持を要請。手数料をめぐる加盟店とカード業界の対立が続く。"
+        "date": "2026-12-16",
+        "title": "JCB、国内加盟店向けに多通貨決済サービス（DCC）を提供",
+        "link": "https://paymentnavi.com/paymentnews/188194.html",
+        "summary": "訪日客が自国通貨で支払える仕組みを国内加盟店に提供。インバウンド決済の利便性と加盟店収益を両取り。"
       },
       {
         "source": "ペイメントナビ",
-        "date": "2026-12-10",
-        "title": "2026年7〜9月のクレジットカード不正利用被害額は前期比12.2%減少（JCA）",
-        "link": "https://paymentnavi.com/paymentnews/187938.html",
-        "summary": "日本クレジット協会の四半期調査で不正被害が減少。対策強化の効果か、手口の移行かを見極めたい。"
+        "date": "2026-12-16",
+        "title": "次世代ギフトカード「QUOカード プラス」2027年3月開始へ（クオカード）",
+        "link": "https://paymentnavi.com/paymentnews/188183.html",
+        "summary": "創立40周年を機に定番ギフトカードを刷新。使いやすさ・贈りやすさを高め、デジタルギフト競争に対応。"
       },
       {
         "source": "ペイメントナビ",
-        "date": "2026-12-10",
-        "title": "インフィニオン、UWBを使うウォークスルー決済を展示（SFF26）",
-        "link": "https://paymentnavi.com/paymentnews/187942.html",
-        "summary": "端末にかざさず通過するだけで払う「見えない決済」を提案。決済のUIが消えていく方向性を示す技術展示。"
+        "date": "2026-12-16",
+        "title": "売上がそのまま信用力に、「PayPay資金調達」と「PayPay店舗専用ローン」が描くデータ与信",
+        "link": "https://paymentnavi.com/paymentnews/188000.html",
+        "summary": "決済データを使った加盟店向け融資を拡充。決済事業者が与信の担い手になる「埋め込み金融」の国内事例。"
+      },
+      {
+        "source": "ペイメントナビ",
+        "date": "2026-12-16",
+        "title": "「みせるモバイル定期券」を2027年3月13日から開始（JR西日本/JR東海/JR四国）",
+        "link": "https://paymentnavi.com/paymentnews/188185.html",
+        "summary": "スマホ画面を見せるだけの定期券をJR3社が導入。ICカードを持たない地域でもモバイル化が進む。"
+      },
+      {
+        "source": "PaymentsDive",
+        "date": "2026-12-15",
+        "title": "Nacha、ACH不正への対策に乗り出す",
+        "link": "https://www.paymentsdive.com/news/nacha-seeks-to-battle-ach-fraud/885960/",
+        "summary": "本人による不正（ファーストパーティ詐欺）は増加中だが識別が難しいと業界団体。口座間決済の信頼性が焦点。"
+      },
+      {
+        "source": "PaymentsDive",
+        "date": "2026-12-15",
+        "title": "Amex、プラチナカード刷新から得た教訓",
+        "link": "https://www.paymentsdive.com/news/amex-gleans-card-reset-lessons/885919/",
+        "summary": "年会費を引き上げても会員が離れなかったことにCEOも驚き。プレミアムカードの価格決定力を示す事例。"
+      },
+      {
+        "source": "PaymentsDive",
+        "date": "2026-12-14",
+        "title": "Visa・Fiserv、サイバー脅威への対応を強化",
+        "link": "https://www.paymentsdive.com/news/visa-fiserv-react-to-cyberthreats/877233/",
+        "summary": "AI攻撃や量子計算への耐性技術に投資。決済インフラの防御が次の競争軸に。"
       }
     ],
     "Agentic Commerce": [
       {
+        "source": "PYMNTS",
+        "date": "2026-12-16",
+        "title": "Adobe、顧客の代理で買い物するAIエージェントにブランドが対応できる新ツール",
+        "link": "https://www.pymnts.com/news/artificial-intelligence/2026/adobe-equips-brands-to-win-personal-ai-agent-shoppers/",
+        "summary": "ブランドが消費者のAIエージェントと直接やりとりする仕組みを提供。エージェント向けマーケティングの始まり。"
+      },
+      {
+        "source": "PYMNTS",
+        "date": "2026-12-16",
+        "title": "Klarna、FTCの購入者保護をめぐる指摘で1,600万ドル支払い和解",
+        "link": "https://www.pymnts.com/legal/2026/klarna-pays-16-million-to-settle-ftc-buyer-protection-claims/",
+        "summary": "BNPL大手の購入者保護の説明が問題視され和解。BNPLへの消費者保護規制が実効性を持ち始めた。"
+      },
+      {
+        "source": "PYMNTS",
+        "date": "2026-12-16",
+        "title": "The Clearing House、2027年は「決済の速さ」の先を見据える",
+        "link": "https://www.pymnts.com/real-time-payments/2026/the-clearing-house-looks-beyond-payment-speed-in-2027/",
+        "summary": "米即時決済網の運営者が、速さの訴求より活用ユースケースの拡大を重視。即時決済は普及の次の段階へ。"
+      },
+      {
+        "source": "PYMNTS",
+        "date": "2026-12-16",
+        "title": "BNPL利用者は分割払いをカード特典と同等に重視",
+        "link": "https://www.pymnts.com/bnpl/2026/bnpl-users-put-financing-on-par-with-card-rewards/",
+        "summary": "還元・ポイントだけでは顧客価値の一部しか満たせないとの調査。加盟店の支払手段設計に示唆。"
+      },
+      {
+        "source": "PYMNTS",
+        "date": "2026-12-16",
+        "title": "Microsoft、法人向けCopilotの週間利用者が倍増し8,000万人超に",
+        "link": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/",
+        "summary": "企業向けAIアシスタントの利用が1年で倍増。業務エージェントの浸透度を測る指標。"
+      },
+      {
+        "source": "PYMNTS",
+        "date": "2026-12-16",
+        "title": "Synapse和解が露呈させたフィンテック連携の盲点",
+        "link": "https://www.pymnts.com/news/banking/2026/synapse-settlement-exposes-a-blind-spot-in-fintech-finance/",
+        "summary": "BaaS仲介の破綻処理で銀行側の負担額が1月に審理へ。フィンテック提携のリスク配分が問われる。"
+      },
+      {
         "source": "PaymentsDive",
-        "date": "2026-12-08",
-        "title": "AIエージェントによる決済をどう信頼するか",
-        "link": "https://www.paymentsdive.com/news/how-to-trust-ai-agent-payments/876660/",
-        "summary": "カードを使うエージェントへの対応を関係者が模索中。認証・不正検知・紛争処理のルールづくりが急務。"
-      },
-      {
-        "source": "PYMNTS",
-        "date": "2026-12-11",
-        "title": "Meta、WhatsAppから100億ドル規模のAIエージェント「Instinct」を撤去",
-        "link": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/",
-        "summary": "予約・手配を代行するエージェントを12/14で終了。巨額投資でもチャット内コマースの定着は容易でない。"
-      },
-      {
-        "source": "PYMNTS",
-        "date": "2026-12-11",
-        "title": "OpenAI、動きと音を直接認識する新モデル「GPT-6.3 Astra」を発表",
-        "link": "https://www.pymnts.com/news/2026/openai-introduces-gpt-6-3-astra-that-can-perceive-motion-and-sound/",
-        "summary": "映像の動きと音を直接扱う初のフラッグシップ。エージェントが現実の買い物場面を理解する能力が広がる。"
-      },
-      {
-        "source": "PYMNTS",
-        "date": "2026-12-11",
-        "title": "法人出張は「固定の利用上限」を見直す方向へ",
-        "link": "https://www.pymnts.com/transportation/travel-payments/2026/corporate-travel-challenges-the-fixed-spending-limit/",
-        "summary": "承認から購入までに価格が動く出張費に、固定上限が合わなくなっている。動的な支出管理への移行を示唆。"
-      },
-      {
-        "source": "PYMNTS",
-        "date": "2026-12-11",
-        "title": "SharkNinja、AIでSNS上の声を追跡",
-        "link": "https://www.pymnts.com/news/artificial-intelligence/2026/sharkninja-uses-ai-to-track-social-chatter/",
-        "summary": "商品比較やアクセサリー探しに迷う購入者の声をAIで把握。購買前の迷いを減らす売り手側のAI活用例。"
-      },
-      {
-        "source": "PYMNTS",
-        "date": "2026-12-11",
-        "title": "Rent the Runway、AIのパーソナライズとバーチャル試着で利用者の関与が向上",
-        "link": "https://www.pymnts.com/earnings/2026/rent-the-runway-boosts-engagement-with-ai-powered-personalization-and-virtual-try-ons/",
-        "summary": "AIによる商品発見機能が決算で成果として語られた。AIの購買支援が業績指標に表れ始めている。"
+        "date": "2026-12-14",
+        "title": "YouTubeで決済は流れるか",
+        "link": "https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/",
+        "summary": "Googleが広告から直接購入できる導線を提供。購買摩擦は減るが、支払先の分かりにくさが課題に。"
       }
     ],
     "デジタルアイデンティティ/VC": [
       {
         "source": "Biometric Update",
-        "date": "2026-12-11",
-        "title": "チェコのデジタルIDアプリ「eDoklady」、サイバー攻撃で12日間に2度目の停止",
-        "link": "https://www.biometricupdate.com/202612/czech-edoklady-goes-offline-again-after-cyberattack-prompts-network-shutdown",
-        "summary": "国のデジタルIDと市民ポータルが再びダウン。ID基盤が止まると行政・民間の手続きがまとめて止まる。"
+        "date": "2026-12-15",
+        "title": "AIエージェントの身元と認可、2027年デジタルコマースの最優先課題に",
+        "link": "https://www.biometricupdate.com/202612/ai-agent-identity-and-authorization-emerge-as-priorities-for-digital-commerce-in-2027",
+        "summary": "エージェントが代理購入する時代に、委任関係と権限の証明が必須に。ID業界の2027年の主戦場。"
       },
       {
         "source": "Biometric Update",
-        "date": "2026-12-11",
-        "title": "金融サービスには「動的な本人確認と認可」が必要",
-        "link": "https://www.biometricupdate.com/202612/financial-services-need-dynamic-identity-authorization-for-continuous-trust-shift",
-        "summary": "乗っ取りやマネーミュール対策として、開設後も利用者と権限を検証し続ける設計への転換を提言。"
+        "date": "2026-12-15",
+        "title": "Ingenico、仏でEUDIウォレットによる店頭年齢確認、伊で手のひら静脈決済を実証",
+        "link": "https://www.biometricupdate.com/202612/ingenico-pilots-eudi-wallet-age-verification-in-france-palm-vein-payments-in-italy",
+        "summary": "パリのたばこ店でデジタルIDウォレットによる年齢確認を検証。EUDIウォレットの店頭ユースケース。"
       },
       {
         "source": "Biometric Update",
-        "date": "2026-12-11",
-        "title": "米フィンテックAvantで情報漏えい、約1,100万人の本人情報が流出",
-        "link": "https://www.biometricupdate.com/202612/avant-breach-exposes-identity-data-on-nearly-11-million-people",
-        "summary": "社会保障番号を含む個人情報が流出。漏えいした本人情報が、なりすまし口座開設に使われるリスクが高まる。"
+        "date": "2026-12-15",
+        "title": "インドUIDAI、Aadhaar認証基盤に耐量子暗号への移行を指示",
+        "link": "https://www.biometricupdate.com/202612/uidai-orders-post-quantum-cryptography-upgrade-for-aadhaar-authentication-infrastructure",
+        "summary": "2027年1月15日を期限に認証機関へ暗号基盤の更新を義務化。国民ID基盤で耐量子化が先行する事例。"
       },
       {
         "source": "Biometric Update",
-        "date": "2026-12-11",
-        "title": "GPUドライバーの脆弱性から韓国PAYCOのウォレット利用者570万人の本人情報が流出",
-        "link": "https://www.biometricupdate.com/202612/how-a-gpu-driver-flaw-exposed-identity-data-on-5-7m-payco-digital-wallet-users",
-        "summary": "クラウドのNVIDIAドライバーの欠陥から別リージョンのDBに到達。AI基盤が新たな攻撃経路になった事例。"
+        "date": "2026-12-15",
+        "title": "ウクライナ、Diiaアプリで EU互換のデジタルID文書のベータテスト開始",
+        "link": "https://www.biometricupdate.com/202612/ukraine-begins-beta-testing-eu-compatible-digital-id-documents-in-diia",
+        "summary": "欧州標準の資格情報をDiiaに搭載し、EUのデジタルIDエコシステムとの接続を目指す。"
       },
       {
         "source": "Biometric Update",
-        "date": "2026-12-11",
-        "title": "SNSの年齢確認ルール、2027年は本格執行の年に",
-        "link": "https://www.biometricupdate.com/202612/social-media-age-rules-face-a-year-of-enforcement-in-2027",
-        "summary": "各国で制定が進んだSNS年齢規制が執行段階へ。年齢確認技術の需要と、プライバシーとの両立が課題に。"
+        "date": "2026-12-15",
+        "title": "西アフリカECOWAS、2027年1月から生体認証IDカードを域内渡航に利用可能に",
+        "link": "https://www.biometricupdate.com/202612/ecowas-leaders-confirm-biometric-id-for-regional-travel-from-january-2027",
+        "summary": "加盟12カ国で国民IDカードを渡航文書として相互承認。地域単位のID相互運用が実現へ。"
       },
       {
         "source": "Biometric Update",
-        "date": "2026-12-11",
-        "title": "米CBP、歩行者の出国時に歩きながら顔認証する仕組みを検討",
-        "link": "https://www.biometricupdate.com/202612/cbp-seeks-walk-through-facial-biometrics-for-pedestrian-border-exits",
-        "summary": "出国する歩行者の9割以上の顔を撮影できるカメラを業者に照会。立ち止まらない本人確認が国境でも進む。"
+        "date": "2026-12-15",
+        "title": "英国、豪州に続きSNSの年齢制限を導入、より厳格な年齢確認を要求",
+        "link": "https://www.biometricupdate.com/202612/uk-builds-on-australian-social-media-restrictions-with-tougher-age-assurance-requirements",
+        "summary": "2027年5月26日施行。年齢確認（エイジアシュアランス）技術の需要が英国でも急拡大する見通し。"
       },
       {
-        "source": "Biometric Update",
-        "date": "2026-12-11",
-        "title": "VU Security、iBeta Level 3の生体検知テストで攻撃の受け入れゼロ",
-        "link": "https://www.biometricupdate.com/202612/vu-security-records-zero-accepted-attacks-in-ibeta-level-3-liveness-testing",
-        "summary": "中南米の生体認証企業として初めて最上位の偽装検知基準に適合。ディープフェイク対策の水準競争が進む。"
+        "source": "金融庁",
+        "date": "2026-12-15",
+        "title": "令和8年犯収法改正に係る規則（案）のパブリックコメントを開始",
+        "link": "https://www.fsa.go.jp/news/r8/sonota/20261215/20261215.html",
+        "summary": "犯罪収益移転防止法改正に伴う本人確認実務の細則案。金融機関・決済事業者のKYC運用に影響。"
       }
     ],
     "コンサル/政策": [
       {
         "source": "McKinsey Insights",
-        "date": "2026-12-09",
-        "title": "AIがもたらす事業価値と破壊",
-        "link": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
-        "summary": "2035年までに最大12兆ドルが動くとMGIが試算。AIは価値を増やす一方で、価値の持ち主を入れ替える。"
+        "date": "2026-12-16",
+        "title": "AIエージェントにはマスターデータ管理が必要で、MDMにもエージェントが必要",
+        "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
+        "summary": "エージェントは整ったデータに依存しつつ、データ整備の自動化役にもなる。相互依存の設計論。"
       },
       {
         "source": "McKinsey Insights",
-        "date": "2026-12-10",
-        "title": "AIの次の主戦場：AIインフラの未来",
-        "link": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructure",
-        "summary": "宇宙データセンター、先端冷却、原子力などがAIインフラを変えうると整理。電力確保が競争力の源泉に。"
-      },
-      {
-        "source": "McKinsey Insights",
-        "date": "2026-12-10",
-        "title": "医療の収益サイクル全体にエージェント型AIを広げる",
-        "link": "https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle",
-        "summary": "多くの医療機関が請求業務にAIを入れたが成果は限定的。部門横断の連携が成否を分けると指摘。"
-      },
-      {
-        "source": "McKinsey Insights",
-        "date": "2026-12-09",
-        "title": "OpenAIのチーフエコノミストが人間に強気な理由",
-        "link": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/why-openais-chief-economist-is-bullish-on-humans",
-        "summary": "AI投資を成長に変えるのは人間の判断だと主張。成功と失敗を分ける要因を経済学者の視点で解説。"
-      },
-      {
-        "source": "総務省",
         "date": "2026-12-14",
-        "title": "「AIによるリスク」の検討ワーキンググループ（第4回）",
-        "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02tsushin06_04000150.html",
-        "summary": "総務省がAIのリスクを検討する会合の4回目。国内のAIガバナンス議論の進み具合を追う材料。"
+        "title": "顧客対応の現状2027：エージェント活用の価値創出で先行企業が抜け出す",
+        "link": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
+        "summary": "第6回調査で、顧客対応AIを収益性と顧客成果に結びつけた先行企業との差が拡大していると指摘。"
+      },
+      {
+        "source": "McKinsey Insights",
+        "date": "2026-12-15",
+        "title": "信頼が鍵：AI時代の財務指標を正しく扱うには",
+        "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right",
+        "summary": "主要LLMが数値取得や指標計算で誤る実態を調査。投資家・アナリスト・CFOがAIを使う際の注意点。"
+      },
+      {
+        "source": "McKinsey Insights",
+        "date": "2026-12-14",
+        "title": "Vismaに学ぶ、AI時代のソフトウェア事業の作り方",
+        "link": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
+        "summary": "欧州SaaS大手のCEOが買収・イノベーション・組織づくりを語る。AIでSaaSモデルが揺らぐ中の打ち手。"
       },
       {
         "source": "金融庁",
-        "date": "2026-12-10",
-        "title": "「スルガ銀行アパマン問題の全面解決に向けて」を公表",
-        "link": "https://www.fsa.go.jp/news/r8/ginkou/20261210.html",
-        "summary": "長期化した不正融資問題で金融庁が解決に向けた方針を公表。銀行の顧客保護と監督姿勢を示す一件。"
+        "date": "2026-12-15",
+        "title": "金融審議会「成長企業への資金供給の在り方等に関するWG」報告を公表",
+        "link": "https://www.fsa.go.jp/singi/singi_kinyu/tosin/20261215.html",
+        "summary": "スタートアップ等への資金供給制度の見直し方針を取りまとめ。今後の法改正の方向性を示す。"
+      },
+      {
+        "source": "総務省",
+        "date": "2026-12-15",
+        "title": "フロンティアAI時代の通信事業におけるデータ保護・セキュリティの在り方に関する検討会（第5回・第6回）",
+        "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/data_protection/02kiban18_02000536.html",
+        "summary": "高度AIの登場を踏まえ、通信事業者のデータ保護・安全管理ルールを検討。AI時代の通信規律の論点整理。"
+      },
+      {
+        "source": "デジタル庁",
+        "date": "2026-12-15",
+        "title": "第4回 日EUデジタルパートナーシップ閣僚級会合の結果",
+        "link": "https://www.digital.go.jp/news/d37c295a-17eb-4ca9-87dd-6f0ee87146ae",
+        "summary": "日EUでデジタル分野の協力を確認。デジタルIDやデータ流通の相互運用に向けた政策連携の場。"
       }
     ]
   }
